@@ -280,5 +280,5 @@ footer p { max-width: 60ch; }
 /* founder quote */
 .quote { margin: 0 0 8px; padding: 24px 28px; border-inline-start: 4px solid var(--key); background: var(--panel); border-radius: 0 var(--r) var(--r) 0; }
 .quote p { font: 700 clamp(22px, 1.4vw + 14px, 30px)/1.25 var(--f-display); font-stretch: 87.5%; letter-spacing: -.01em; color: var(--fg); text-wrap: balance; }
-.quote footer { margin-top: 14px; font: 500 14px/1 var(--f-mono); color: var(--key-text); }
+.quote footer { border: 0; padding: 0; margin-top: 14px; font: 500 14px/1 var(--f-mono); color: var(--key-text); }
 .quote footer::before { content: "— "; }
