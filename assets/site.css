@@ -65,6 +65,21 @@ p { margin: 0; text-wrap: pretty; }
 :root[data-theme="dark"] .icon-btn .moon { display: none; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .icon-btn .sun { display: block; } :root:not([data-theme="light"]) .icon-btn .moon { display: none; } }
 @media (max-width: 720px) { .top nav a.link { display: none; } }
+/* phone menu: built by site.js from the header links, so every page lists the same pages */
+.menu-btn { display: none; align-items: center; gap: 8px; height: 44px; padding: 0 14px; border-radius: 10px; border: 1px solid var(--line); background: transparent; color: var(--fg); font: 600 15px/1 var(--f-body); cursor: pointer; }
+.menu-btn:hover { background: var(--bg-2); border-color: var(--line-2); }
+.menu-btn svg { width: 18px; height: 18px; }
+.menu-btn .x { display: none; }
+.menu-btn[aria-expanded="true"] .x { display: block; }
+.menu-btn[aria-expanded="true"] .bars { display: none; }
+.top nav.mnav { display: grid; gap: 2px; align-items: stretch; }
+.top nav.mnav[hidden] { display: none; }
+.mnav { position: absolute; top: 100%; inset-inline: 0; background: var(--bg); border-block: 1px solid var(--line); box-shadow: var(--shadow); padding: 8px var(--gutter) 14px; }
+.mnav a { display: flex; align-items: center; min-height: 48px; padding: 0 12px; border-radius: 10px; text-decoration: none; color: var(--fg-2); font-weight: 500; font-size: 17px; }
+.mnav a:hover { background: var(--bg-2); color: var(--fg); }
+.mnav a[aria-current="page"] { color: var(--fg); background: var(--bg-2); }
+@media (max-width: 720px) { .menu-btn:not([hidden]) { display: inline-flex; } }
+@media (min-width: 721px) { .mnav { display: none !important; } }
 
 /* ===== buttons ===== */
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 48px; padding: 0 22px; border-radius: 12px; font: 600 16px/1 var(--f-body); text-decoration: none; border: 1px solid transparent; cursor: pointer; transition: background .2s var(--ease), border-color .2s var(--ease), transform .2s var(--ease); }
