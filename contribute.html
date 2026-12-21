@@ -118,6 +118,19 @@
           <p>Shanidar is English-only for now, while it changes quickly. When it's ready for other languages, we'll ask for help here first.</p>
         </article>
       </div>
+      <div class="card yes hw reveal" id="hardware" aria-labelledby="hw-h">
+        <div>
+          <h3 id="hw-h">Have a Mac or an AMD graphics card?</h3>
+          <p>The maintainers test on NVIDIA only, so a report from your computer tells us something we can't find out ourselves. "It didn't work" is a useful result too.</p>
+          <a class="btn ghost" href="https://github.com/peshawa65/shanidar/blob/master/docs/good-first-issues.md#19-test-shanidar-on-an-apple-silicon-mac-and-report-the-speed" rel="noopener"><svg aria-hidden="true"><use href="#i-code"/></svg>See tasks #19–#25</a>
+          <p class="note">They're listed in <code>docs/good-first-issues.md</code> for now, not yet as GitHub issues.</p>
+        </div>
+        <ul>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><b>Speed reports.</b> Run a small model on an Apple Silicon Mac or a Radeon card and send us the numbers <span class="nw">(#19, #20)</span>. No code needed.</span></li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><b>Sandbox GPU checks.</b> See whether the graphics card still works inside Shanidar's OS sandbox on macOS, Windows or Linux <span class="nw">(#21–#23)</span>.</span></li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><b>Research.</b> Look for a safe way to let training jobs use AMD and Mac GPUs, and write up what you find <span class="nw">(#24, #25)</span>.</span></li>
+        </ul>
+      </div>
     </div>
   </section>
 

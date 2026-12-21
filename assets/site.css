@@ -299,7 +299,16 @@ footer p { max-width: 60ch; }
 .quote footer::before { content: "— "; }
 
 /* contribute page */
-.timeline code, .feature code { font: 500 .86em var(--f-mono); background: var(--bg-2); padding: 1px 6px; border-radius: 6px; border: 1px solid var(--line); overflow-wrap: anywhere; }
+.timeline code, .feature code, .hw code { font: 500 .86em var(--f-mono); background: var(--bg-2); padding: 1px 6px; border-radius: 6px; border: 1px solid var(--line); overflow-wrap: anywhere; }
 .alt .timeline code { background: var(--panel); }
 .timeline span a, .feature p a, .card li a, .head p a { color: var(--fg); }
 .soon { display: inline-block; vertical-align: middle; margin-inline-start: 6px; font: 500 12px/1 var(--f-mono); padding: 5px 8px; border-radius: 6px; background: var(--bg-2); border: 1px solid var(--line); color: var(--muted); letter-spacing: 0; }
+
+/* contribute: hardware call-out (Mac / AMD) */
+.hw { margin-top: 32px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 16px 40px; align-items: start; }
+.hw h3 { display: block; }
+.hw p { margin-top: 12px; color: var(--fg-2); }
+.hw .btn { margin-top: 22px; }
+.hw ul { margin-top: 4px; }
+.hw .nw { white-space: nowrap; }
+@media (max-width: 880px) { .hw { grid-template-columns: minmax(0, 1fr); } .hw ul { margin-top: 12px; } }
