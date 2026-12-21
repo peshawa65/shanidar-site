@@ -14,7 +14,7 @@
   const onScroll = () => header.classList.toggle('scrolled', scrollY > 4);
   addEventListener('scroll', onScroll, { passive: true }); onScroll();
 
-  // Phone menu (the header links are hidden at 720 px and below). Built from the same links,
+  // Phone menu (the header links are hidden at 960 px and below). Built from the same links,
   // so every page lists the same pages. Without JavaScript the button never appears.
   const nav = header.querySelector('nav'), links = [...nav.querySelectorAll('a.link')];
   if (links.length) {
@@ -38,6 +38,6 @@
     document.addEventListener('keydown', e => { if (e.key === 'Escape' && !panel.hidden) { e.preventDefault(); setOpen(false, true); } });
     document.addEventListener('click', e => { if (!panel.hidden && !panel.contains(e.target) && !menu.contains(e.target)) setOpen(false); });
     panel.addEventListener('focusout', e => { if (!panel.hidden && e.relatedTarget && !panel.contains(e.relatedTarget) && e.relatedTarget !== menu) setOpen(false); });
-    matchMedia('(min-width: 721px)').addEventListener('change', e => { if (e.matches) setOpen(false); });
+    matchMedia('(min-width: 961px)').addEventListener('change', e => { if (e.matches) setOpen(false); });
   }
 }
