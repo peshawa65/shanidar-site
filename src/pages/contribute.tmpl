@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contribute to Shanidar</title>
+<meta name="description" content="Help build Shanidar: code, plugins, docs, testing on your own PC, or sharing a computer. Start with a good first issue.">
+{{> head}}
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+{{> icons}}
+
+{{> header}}
+
+<main id="main">
+  <section class="page-hero">
+    <div class="wrap">
+      <span class="eyebrow">Contribute</span>
+      <h1>Build Shanidar with us.</h1>
+      <p class="lead">Shanidar is open source and built by its community. You don't need to be an expert: students, researchers and first-time contributors are welcome, and every kind of help counts.</p>
+      <div class="actions" style="display:flex;flex-wrap:wrap;gap:12px;margin-top:32px">
+        <a class="btn primary" href="{{cfg.repo}}/labels/good%20first%20issue" rel="noopener"><svg aria-hidden="true"><use href="#i-check"/></svg>Good first issues</a>
+        <a class="btn ghost" href="{{cfg.repo}}" rel="noopener"><svg aria-hidden="true"><use href="#i-code"/></svg>See the code on GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="course" aria-hidden="true"></div>
+
+  <section aria-labelledby="ways-h">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">Ways to help</span>
+        <h2 id="ways-h">Pick what suits you.</h2>
+        <p>Code is only one part. Some of the most useful help is a clear guide, a careful test on an old PC, or a computer shared in the evenings.</p>
+      </div>
+      <div class="features">
+        <article class="feature">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg>
+          <h3>Code</h3>
+          <p>Fix a bug or build a feature in Python (FastAPI and SQLite) or the web page (plain JavaScript). Start with an issue labelled <em>good first issue</em>.</p>
+        </article>
+        <article class="feature">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 2v6M15 2v6M6 8h12v3a6 6 0 0 1-12 0zM12 17v5"/></svg>
+          <h3>Plugins</h3>
+          <p>Write a small tool others can run: a prompt or a short Python script. Every public plugin is reviewed before anyone else can use it.</p>
+        </article>
+        <article class="feature">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5.5A2.5 2.5 0 0 1 4.5 3H10a2 2 0 0 1 2 2v15a2 2 0 0 0-2-2H2zM22 5.5A2.5 2.5 0 0 0 19.5 3H14a2 2 0 0 0-2 2v15a2 2 0 0 1 2-2h8z"/></svg>
+          <h3>Docs and guides</h3>
+          <p>If a step confused you, it will confuse the next person too. Fix it, or write the guide you wish you'd had.</p>
+        </article>
+        <article class="feature">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v5.5L4.6 18.2A1.9 1.9 0 0 0 6.3 21h11.4a1.9 1.9 0 0 0 1.7-2.8L14 8.5V3M7 15h10"/></svg>
+          <h3>Test on your own PC</h3>
+          <p>Try Shanidar on Linux, Windows, macOS, an old laptop or an unusual GPU, and report what breaks, with the steps to see it.</p>
+        </article>
+        <article class="feature">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>
+          <h3>Share a computer</h3>
+          <p>Let an idle PC do useful AI work for others. You choose the hours and limits, and can pause or leave at any time. <a href="/pilot.html">Join the pilot</a>.</p>
+        </article>
+        <article class="feature">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h12M9 3v2M5 5c0 5 4 9 9 10M13 5c0 4-3 8-8 10M13 21l4-10 4 10M14.5 17.5h5"/></svg>
+          <h3>Translations <span class="soon">later</span></h3>
+          <p>Shanidar is English-only for now, while it changes quickly. When it's ready for other languages, we'll ask for help here first.</p>
+        </article>
+      </div>
+      <div class="card yes hw" id="hardware" aria-labelledby="hw-h">
+        <div>
+          <h3 id="hw-h">Have a Mac or an AMD graphics card?</h3>
+          <p>The maintainers test on NVIDIA only, so a report from your computer tells us something we can't find out ourselves. "It didn't work" is a useful result too.</p>
+          <a class="btn ghost" href="{{cfg.repo}}/issues?q=is%3Aissue+is%3Aopen+label%3Ahardware" rel="noopener"><svg aria-hidden="true"><use href="#i-code"/></svg>See tasks #19–#25</a>
+        </div>
+        <ul>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><b>Speed reports.</b> Run a small model on an Apple Silicon Mac or a Radeon card and send us the numbers <span class="nw">(<a href="{{cfg.repo}}/issues/19" rel="noopener">#19</a>, <a href="{{cfg.repo}}/issues/20" rel="noopener">#20</a>)</span>. No code needed.</span></li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><b>Sandbox GPU checks.</b> See whether the graphics card still works inside Shanidar's OS sandbox on macOS, Windows or Linux <span class="nw">(<a href="{{cfg.repo}}/issues/21" rel="noopener">#21</a>, <a href="{{cfg.repo}}/issues/22" rel="noopener">#22</a>, <a href="{{cfg.repo}}/issues/23" rel="noopener">#23</a>)</span>.</span></li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><b>Research.</b> Look for a safe way to let training jobs use AMD and Mac GPUs, and write up what you find <span class="nw">(<a href="{{cfg.repo}}/issues/24" rel="noopener">#24</a>, <a href="{{cfg.repo}}/issues/25" rel="noopener">#25</a>)</span>.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="first-pr" aria-labelledby="pr-h">
+    <div class="wrap status">
+      <div class="head">
+        <span class="eyebrow">Your first pull request</span>
+        <h2 id="pr-h">Five steps, from issue to merged.</h2>
+        <p>A pull request is how you offer a change: you copy the project, change your copy, and ask for your change to be added. Small first changes are perfect.</p>
+        <p style="margin-top:14px">Running a session for a club or class? Print the <a href="/workshop.html">workshop handout</a>.</p>
+      </div>
+      <ol class="timeline">
+        <li class="now"><span class="pip" aria-hidden="true"></span><div><b>1. Pick an issue</b><span>Choose a <a href="{{cfg.repo}}/labels/good%20first%20issue" rel="noopener">good first issue</a> and comment that you'd like to take it, so two people don't do the same work.</span></div></li>
+        <li><span class="pip" aria-hidden="true"></span><div><b>2. Fork and clone</b><span>Press <em>Fork</em> on GitHub, then download your copy: <code>git clone https://github.com/&lt;you&gt;/shanidar.git</code></span></div></li>
+        <li><span class="pip" aria-hidden="true"></span><div><b>3. Set up and run the tests</b><span>Install <a href="https://docs.astral.sh/uv/" rel="noopener">uv</a>, then <code>uv sync</code> and <code>uv run pytest -q</code>. The tests need no GPU, Docker or AI models.</span></div></li>
+        <li><span class="pip" aria-hidden="true"></span><div><b>4. Make your change on a branch</b><span><code>git switch -c my-fix</code>, change the code or docs, add a test if it's code, and run the tests again.</span></div></li>
+        <li><span class="pip" aria-hidden="true"></span><div><b>5. Open the pull request</b><span>Push your branch and open a pull request. Say what you changed, why, and how you tested it. A maintainer will review it and may ask questions.</span></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section aria-labelledby="rules-h">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">The ground rules</span>
+        <h2 id="rules-h">Kind, careful, and in the open.</h2>
+      </div>
+      <div class="promise">
+        <div class="card yes">
+          <h3><svg aria-hidden="true"><use href="#i-check"/></svg>How we work</h3>
+          <ul>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Everyone follows the <a href="{{cfg.repo}}/blob/master/CODE_OF_CONDUCT.md" rel="noopener">Code of Conduct</a>. Be kind; questions in review are about the code, not about you.</span></li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>One topic per pull request, with a short description of what and why. Smaller changes are reviewed faster.</span></li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>The full guide, with code style and test rules, is in <a href="{{cfg.repo}}/blob/master/CONTRIBUTING.md" rel="noopener">CONTRIBUTING.md</a>.</span></li>
+          </ul>
+        </div>
+        <div class="card honest">
+          <h3><svg aria-hidden="true"><use href="#i-shield"/></svg>Good to know</h3>
+          <ul>
+            <li><svg aria-hidden="true"><use href="#i-info"/></svg><span>Found a security problem? Report it privately as described in <a href="{{cfg.repo}}/blob/master/SECURITY.md" rel="noopener">SECURITY.md</a>, not in a public issue.</span></li>
+            <li><svg aria-hidden="true"><use href="#i-info"/></svg><span>Never put passwords, API keys or personal data in code, issues or screenshots.</span></li>
+            <li><svg aria-hidden="true"><use href="#i-info"/></svg><span><b>License:</b> your contribution is licensed under Apache-2.0, the same as the project. There's no separate agreement to sign.</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt cta" aria-labelledby="cta-h">
+    <div class="wrap">
+      <svg class="mark" aria-hidden="true" style="color:var(--fg)"><use href="#logo-arch"/></svg>
+      <h2 id="cta-h">Every stone holds up the others.</h2>
+      <p>Pick a first issue, or write to us if you're not sure where to start. We'll help you find something that fits.</p>
+      <div class="actions">
+        <a class="btn primary" href="{{cfg.repo}}/labels/good%20first%20issue" rel="noopener"><svg aria-hidden="true"><use href="#i-check"/></svg>Good first issues</a>
+        <a class="btn ghost" href="mailto:{{cfg.email}}?subject=Contributing%20to%20Shanidar"><svg aria-hidden="true"><use href="#i-mail"/></svg>Ask where to start</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+
+
+{{> footer}}
+
+<script src="/assets/site.js" defer></script>
+</body>
+</html>

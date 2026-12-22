@@ -1,0 +1,79 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:05.000
+This is Shanidar: an open-source, community-powered AI cloud.
+
+00:00:05.400 --> 00:00:07.406
+Maya, a student, signs up.
+
+00:00:07.406 --> 00:00:09.876
+Basic chat is free for everyone.
+
+00:00:09.876 --> 00:00:15.200
+No computer with a model is online yet, and the page says so plainly.
+
+00:00:15.500 --> 00:00:20.300
+So Maya runs the Shanidar worker on her own laptop.
+
+00:00:20.600 --> 00:00:24.435
+Models on her own PC are free and private.
+
+00:00:24.435 --> 00:00:33.200
+Nothing leaves her computer, and the answer streams through one standard, OpenAI-compatible API.
+
+00:00:33.600 --> 00:00:38.670
+Now a university lab wants to share two computers.
+
+00:00:38.670 --> 00:00:41.611
+An admin creates a join code.
+
+00:00:41.611 --> 00:00:48.000
+It works for two PCs, expires in a day, and is shown only once.
+
+00:00:48.400 --> 00:00:51.351
+The lab PCs join as volunteers.
+
+00:00:51.351 --> 00:00:56.300
+Private work, like Maya's files, never goes to them.
+
+00:00:56.600 --> 00:01:02.215
+Maya starts a job, and it runs on lab PC one.
+
+00:01:02.215 --> 00:01:10.200
+Now we switch that computer off, right in the middle of the job.
+
+00:01:10.600 --> 00:01:18.000
+Fifteen seconds later its lease runs out, and lab PC two takes the job over.
+
+00:01:18.400 --> 00:01:18.778
+Done.
+
+00:01:18.778 --> 00:01:20.216
+Short jobs restart.
+
+00:01:20.216 --> 00:01:24.000
+Long ones resume from their last saved checkpoint.
+
+00:01:24.400 --> 00:01:28.120
+Members can also share plugins.
+
+00:01:28.120 --> 00:01:32.800
+Every public version is reviewed first.
+
+00:01:33.200 --> 00:01:41.000
+Maya keeps her files on Shanidar, and gives an agent a task.
+
+00:01:41.400 --> 00:01:49.200
+Because it can read her files, it runs only on her own PC, or on trusted computers.
+
+00:01:49.600 --> 00:02:04.000
+Every step is logged, and the page checks what was really saved, so a made-up claim would be flagged.
+
+00:02:04.400 --> 00:02:05.030
+Shanidar.
+
+00:02:05.030 --> 00:02:08.460
+Built by the community, powered by the community.
+
+00:02:08.460 --> 00:02:09.300
+Coming soon.

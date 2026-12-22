@@ -1,17 +1,19 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Shanidar · Community-powered AI, coming soon</title>
-<meta name="description" content="Shanidar is an open-source, community-powered AI platform. Run open AI models free and private on your own PC, or on community computers in a locked sandbox. Coming soon.">
+<title>Shanidar · AI on the computers your campus already has</title>
+<meta name="description" content="An open-source prototype that turns a university lab's own computers into a shared AI service, designed to keep working when the internet doesn't. Seeking its first lab pilot in Sulaymaniyah.">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#F4F0E6" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#17191E" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Shanidar · AI on the computers we already have">
-<meta property="og:description" content="Open-source, community-powered AI. Free and private on your own PC, or on community computers in a sandbox. Coming soon.">
-<meta property="og:image" content="/assets/og.jpg">
+<meta property="og:title" content="Shanidar · AI that runs on the computers we already have">
+<meta property="og:description" content="An open-source prototype that turns a university lab's own computers into a shared AI service, designed to keep working when the internet doesn't. Seeking its first lab pilot in Sulaymaniyah.">
+<meta property="og:image" content="https://shanidar.onrender.com/assets/og.jpg">
+<meta property="og:url" content="https://shanidar.onrender.com/">
+<link rel="canonical" href="https://shanidar.onrender.com/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.ico" sizes="32x32">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
@@ -38,24 +40,24 @@
     <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v5c0 4.5 3 8.4 7 10 4-1.6 7-5.5 7-10V6z"/><path d="m9 12 2 2 4-4"/></symbol>
     <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></symbol>
     <symbol id="i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5M16 7l5 5-5 5"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.1.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03a9.6 9.6 0 0 1 5 0c1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85V21c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></symbol>
   </defs>
 </svg>
 
 <header class="top" id="top">
   <div class="wrap">
-    <a class="brand" href="#main" aria-label="Shanidar home">
+    <a class="brand" href="/" aria-label="Shanidar home">
       <svg class="mark" aria-hidden="true" style="color:var(--fg)"><use href="#logo-arch"/></svg>
       <svg class="word" viewBox="0 0 640 100" aria-hidden="true"><use href="#logo-word"/></svg>
     </a>
-    <nav aria-label="Main">
-      <a class="link" href="#why">Why</a>
-      <a class="link" href="#how">How it works</a>
-      <a class="link" href="#demo">Demo</a>
-      <a class="link" href="#status">Status</a>
+    <nav aria-label="Main" data-menu="Menu" data-dark="Switch to dark theme" data-light="Switch to light theme">
+      <a class="link" href="/#how">How it works</a>
+      <a class="link" href="/#demo">Demo</a>
       <a class="link" href="/pilot.html">Pilot</a>
-      <a class="link" href="/contribute.html">Contribute</a>
-      <a class="link" href="/about.html">About</a>
-      <button class="icon-btn" type="button" id="theme" aria-label="Switch to dark theme" title="Switch theme">
+      <a class="link" href="https://github.com/peshawa65/shanidar" rel="noopener">GitHub</a>
+      <a class="btn primary nav-cta" href="/pilot.html#signup">Join the pilot</a>
+      <button class="icon-btn" type="button" id="theme" aria-label="Switch to dark theme">
         <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4 6.5 6.5 0 0 0 20 14.5z"/></svg>
         <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
       </button>
@@ -65,26 +67,23 @@
 
 <main id="main">
   <!-- HERO -->
-  <section class="hero">
+  <section class="hero" aria-labelledby="hero-h">
     <div class="wrap grid">
       <div>
-        <span class="badge"><span class="dot" aria-hidden="true"></span>Coming soon · Open source</span>
-        <h1>AI that runs on the computers <em>we already have</em>.</h1>
-        <p class="lead">Shanidar is a community-powered AI platform. Run open AI models free and private on your own PC, or on community computers in a locked sandbox. One standard API for every model.</p>
+        <span class="badge"><span class="dot" aria-hidden="true"></span>Working prototype · Open source</span>
+        <h1 id="hero-h">AI that runs on the computers <em>we already have</em>.</h1>
+        <p class="lead">Shanidar turns the computers a university lab already owns and powers into a shared AI service for its students. The models run inside the building, so it's designed to keep working when the internet doesn't.</p>
         <div class="actions">
-          <a class="btn primary" href="mailto:peshawa65@gmail.com?subject=Tell%20me%20when%20Shanidar%20launches">
-            <svg aria-hidden="true"><use href="#i-mail"/></svg>Get notified at launch
-          </a>
-          <a class="btn ghost" href="#demo"><svg aria-hidden="true"><use href="#i-down"/></svg>Watch the 2-minute demo</a>
+          <a class="btn primary" href="/pilot.html">Join the pilot</a>
+          <a class="btn ghost" href="https://github.com/peshawa65/shanidar" rel="noopener"><svg aria-hidden="true"><use href="#i-github"/></svg>View source on GitHub</a>
         </div>
-        <div class="meta">
-          <span><svg aria-hidden="true"><use href="#i-check"/></svg>Apache-2.0</span>
-          <span><svg aria-hidden="true"><use href="#i-check"/></svg>Local-first</span>
-          <span><svg aria-hidden="true"><use href="#i-check"/></svg>Built in Sulaymaniyah, Kurdistan</span>
-        </div>
+        <ul class="meta">
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Apache-2.0</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Free to use</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Built in Sulaymaniyah, Kurdistan</li>
+        </ul>
       </div>
       <div class="art" aria-hidden="true">
-        <div class="ring"></div>
         <svg viewBox="0 0 256 256">
           <path class="arch stone" d="M74 210V176A54 54 0 0 1 109.25 125.36L96.28 76.95A104 104 0 0 0 24 176V210Z"/>
           <path class="arch stone" d="M232 210V176A104 104 0 0 0 159.72 76.95L146.75 125.36A54 54 0 0 1 182 176V210Z"/>
@@ -97,263 +96,289 @@
   <!-- WHY -->
   <section class="alt" id="why" aria-labelledby="why-h">
     <div class="wrap">
-      <div class="head reveal">
+      <div class="head">
         <span class="eyebrow">Why it matters</span>
         <h2 id="why-h">Communities shouldn't have to rent their intelligence from a distant cloud.</h2>
-        <p>Today, using AI well means a data centre far away, a dollar subscription and a reliable connection. Many students, researchers and small organisations have none of those. They do have computers.</p>
+        <p>Using AI well today usually means a data centre far away, a subscription in dollars and a reliable connection. Many students have none of those. Their university does have rooms full of computers.</p>
       </div>
       <div class="stats">
-        <article class="stat reveal">
-          <span class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 2v2M15 2v2M9 20v2M15 20v2M2 9h2M2 15h2M20 9h2M20 15h2"/></svg></span>
+        <div class="stat">
           <div class="n">~90<small>%</small></div>
           <p>of the world's GPU cluster performance sits in just two countries, the United States and China.</p>
           <cite>Source: <a href="https://www.newamerica.org/?p=57812">New America</a></cite>
-        </article>
-        <article class="stat reveal">
-          <span class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span>
+        </div>
+        <div class="stat">
           <div class="n">0 <small>of 100</small></div>
           <p>of the computing clusters able to train large AI models are hosted in developing countries.</p>
           <cite>Source: <a href="https://aiforgood.itu.int/who-controls-frontier-ai-building-a-plan-for-diffused-access/">ITU AI for Good</a></cite>
-        </article>
-        <article class="stat reveal">
-          <span class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8.8a15 15 0 0 1 4.2-2.6M10 5.2a15 15 0 0 1 12 3.6M5 12.6a10 10 0 0 1 3.4-1.9M13 10.6a10 10 0 0 1 6 2M8.5 16.4a5 5 0 0 1 7 0M12 20h.01M3 3l18 18"/></svg></span>
+        </div>
+        <div class="stat">
           <div class="n">66</div>
           <p>internet shutdowns in Iraq in 2023, most during school exams. Online-only AI fails exactly when students need it.</p>
           <cite>Source: <a href="https://freedomhouse.org/country/iraq/freedom-net/2024">Freedom House</a></cite>
-        </article>
+        </div>
       </div>
+      <h3 class="sub">When the internet goes down</h3>
+      <dl class="outage">
+        <div class="ok"><dt>Keeps working</dt><dd>Models that are already downloaded, on lab computers that still have power and are on the same network.</dd></div>
+        <div><dt>Stops</dt><dd>Outside AI providers, new model downloads, and anyone who connects from outside the building.</dd></div>
+        <div class="open"><dt>Not proven yet</dt><dd>Shanidar has run on one laptop. It has not been through a real shutdown in a real lab. The first pilot is how we find out.</dd></div>
+      </dl>
     </div>
   </section>
 
   <!-- HOW -->
   <section id="how" aria-labelledby="how-h">
     <div class="wrap">
-      <div class="head reveal">
+      <div class="head">
         <span class="eyebrow">How it works</span>
         <h2 id="how-h">One gateway. Three ways to run a model.</h2>
-        <p>Every route speaks the same standard API, so apps built for the usual AI services work with Shanidar unchanged. You choose where each request goes.</p>
+        <p>Everyone in the group uses one gateway. It runs on one computer the group controls, such as a lab PC or a small server. There is no central Shanidar cloud behind it.</p>
       </div>
-      <div class="routes">
-        <article class="route key reveal">
-          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div>
-          <h3>Your own PC</h3>
-          <span class="tag">free · private · works offline</span>
-          <p>Run open models on your own computer with Shanidar's built-in model runner. Nothing leaves your machine, and there is nothing to pay. Use <code>local/</code> models.</p>
-        </article>
-        <article class="route reveal">
-          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="7" r="2.5"/><circle cx="18" cy="7" r="2.5"/><circle cx="12" cy="17" r="2.5"/><path d="M8.2 8.4 10.6 15M15.8 8.4 13.4 15M8.5 7h7"/></svg></div>
-          <h3>Community computers</h3>
-          <span class="tag">shared · sandboxed · resilient</span>
-          <p>Members share their idle PCs. Work runs in a locked sandbox with no internet, and nothing is kept afterwards. If a PC goes offline, the job moves to another one. Use <code>community/</code> models.</p>
-        </article>
-        <article class="route reveal">
-          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4"/><path d="m11 12 9-9M17 6l2 2M15 8l2 2"/></svg></div>
-          <h3>Your own keys</h3>
-          <span class="tag">any provider · you are billed directly</span>
-          <p>Bring your own API key for OpenAI, Anthropic, Google, OpenRouter, Mistral and others. Keys are encrypted and never sent to community PCs.</p>
-        </article>
-      </div>
-      <div class="api reveal">
-        <span>The same request, any route:</span>
-        <code>POST /v1/chat/completions &nbsp;{"model": "local/qwen2.5:7b", …}</code>
-      </div>
-      <figure class="diagram reveal">
-        <svg viewBox="0 0 960 330" role="img" aria-labelledby="dg-title dg-desc">
-          <title id="dg-title">How a request travels through Shanidar</title>
-          <desc id="dg-desc">Your apps send one standard request to the Shanidar gateway, which routes it to your own PC, to community computers in a sandbox, or to a provider using your own key.</desc>
-          <!-- apps -->
-          <rect class="dg-box" x="10" y="115" width="210" height="100" rx="14"/>
-          <text class="dg-t" x="115" y="158" text-anchor="middle">Your apps</text>
-          <text class="dg-s" x="115" y="182" text-anchor="middle">chat · agents · code</text>
-          <!-- gateway -->
-          <path class="dg-line" d="M220 165H345"/>
-          <path class="dg-flow" d="M220 165H345"/>
-          <rect class="dg-key" x="345" y="100" width="250" height="130" rx="16"/>
-          <text class="dg-tk" x="470" y="160" text-anchor="middle">SHANIDAR GATEWAY</text>
-          <text class="dg-sk" x="470" y="186" text-anchor="middle">one standard API</text>
-          <!-- routes -->
-          <path class="dg-line" d="M595 140C660 140 660 55 730 55"/><path class="dg-flow" d="M595 140C660 140 660 55 730 55"/>
-          <path class="dg-line" d="M595 165H730"/><path class="dg-flow" d="M595 165H730"/>
-          <path class="dg-line" d="M595 190C660 190 660 275 730 275"/><path class="dg-flow" d="M595 190C660 190 660 275 730 275"/>
-          <rect class="dg-box" x="730" y="10" width="220" height="90" rx="14"/>
-          <text class="dg-t" x="840" y="48" text-anchor="middle">Your own PC</text>
-          <text class="dg-s" x="840" y="72" text-anchor="middle">local/ · free · private</text>
-          <rect class="dg-box" x="730" y="120" width="220" height="90" rx="14"/>
-          <text class="dg-t" x="840" y="158" text-anchor="middle">Community PCs</text>
-          <text class="dg-s" x="840" y="182" text-anchor="middle">community/ · sandboxed</text>
-          <rect class="dg-box" x="730" y="230" width="220" height="90" rx="14"/>
-          <text class="dg-t" x="840" y="268" text-anchor="middle">Providers</text>
-          <text class="dg-s" x="840" y="292" text-anchor="middle">your own key</text>
-        </svg>
-        <figcaption>You decide where each request goes. Falling back to a less private route is never automatic.</figcaption>
+      <figure class="flow">
+        <div class="flow-map">
+          <div class="node"><b>Students and staff</b><span>web page, apps or terminal</span></div>
+          <div class="node gate"><b>Shanidar gateway</b><span>one computer your group controls</span></div>
+          <ul class="ways">
+            <li class="node"><b>Your own PC</b><span>free · no other member's PC sees it</span></li>
+            <li class="node"><b>Community PCs</b><span>the lab's computers first</span></li>
+            <li class="node"><b>Your own keys</b><span>an outside provider · needs internet</span></li>
+          </ul>
+        </div>
+        <figcaption>You choose the route. Shanidar never falls back to a less private one unless you allow it.</figcaption>
       </figure>
+
+      <!-- Simple / Developers. Without JavaScript the switch stays hidden and both parts show, one after the other. -->
+      <div class="detail" id="detail">
+        <div class="seg" role="tablist" aria-label="Level of detail" hidden>
+          <button type="button" role="tab" id="tab-simple" aria-selected="true">Simple</button>
+          <button type="button" role="tab" id="tab-dev" aria-selected="false" tabindex="-1">Developers</button>
+        </div>
+        <div id="simple" data-tab="tab-simple">
+          <div class="routes">
+            <div class="route">
+              <h3>Your own PC</h3>
+              <span class="tag">free · most private</span>
+              <p>The AI model runs on the computer in front of you. No other member's PC sees your question. If someone else runs the gateway, your chats are saved on their server.</p>
+            </div>
+            <div class="route">
+              <h3>Community PCs</h3>
+              <span class="tag">lab first · volunteers later</span>
+              <p>Your question goes to an available computer in the group. In a lab, those are the lab's own PCs. Later, people outside could volunteer theirs, and private work would never be sent to them.</p>
+            </div>
+            <div class="route">
+              <h3>Your own keys</h3>
+              <span class="tag">any provider · billed to you</span>
+              <p>Already pay for OpenAI, Anthropic, Google or another service? Add your key and use it here too. Your question then goes to that company.</p>
+            </div>
+          </div>
+        </div>
+        <div id="developers" data-tab="tab-dev">
+          <div class="dev">
+            <div>
+              <h3>One API, three prefixes</h3>
+              <p>The gateway speaks the OpenAI chat format, so existing SDKs work by changing the base URL. The model name picks the route.</p>
+              <pre dir="ltr" tabindex="0" aria-label="One API, three prefixes"><code>POST /v1/chat/completions
+Authorization: Bearer &lt;your Shanidar key&gt;
+
+{
+  "model": "local/qwen2.5:7b",
+  "messages": [
+    {"role": "user", "content": "Hello"}
+  ]
+}</code></pre>
+              <dl class="prefixes">
+                <div><dt><code dir="ltr">local/</code></dt><dd>Your own worker PCs only.</dd></div>
+                <div><dt><code dir="ltr">community/</code></dt><dd>Any eligible worker in the group. A volunteer's PC answers only inside a sandbox.</dd></div>
+                <div><dt><code dir="ltr">openai/</code> <code dir="ltr">anthropic/</code></dt><dd>Your own API key, sent from the gateway to that provider. Also <code>google/</code>, <code>openrouter/</code>, <code>mistral/</code> and others.</dd></div>
+              </dl>
+            </div>
+            <div>
+              <h3>How it's built</h3>
+              <ul class="plain">
+                <li><b>Gateway and coordinator:</b> one Python app (FastAPI and SQLite). It listens on <code>127.0.0.1:8000</code> until you publish it on your network, and it stores accounts, chats and files.</li>
+                <li><b>Workers:</b> a small agent on each PC pulls jobs over HTTP, so a worker needs no open port.</li>
+                <li><b>Failover:</b> each job is on a 15-second lease, renewed while it runs. If the renewals stop, the job goes back in the queue.</li>
+                <li><b>Engine:</b> a pinned build of llama.cpp's <code>llama-server</code>, checked by SHA-256. Ollama also works on your own and trusted PCs.</li>
+                <li><b>No gateway at all:</b> <code>shanidar serve</code> gives you the same chat API on one PC, and nothing leaves it.</li>
+              </ul>
+              <a class="btn ghost" href="https://github.com/peshawa65/shanidar#readme" rel="noopener"><svg aria-hidden="true"><use href="#i-github"/></svg>Read the README</a>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
   <!-- RESILIENCE -->
-  <section aria-labelledby="res-h">
+  <section class="alt" aria-labelledby="res-h">
     <div class="wrap resil">
-      <div class="head reveal">
+      <div class="head">
         <span class="eyebrow">Built for real conditions</span>
         <h2 id="res-h">When a computer goes away, the work doesn't.</h2>
-        <p>Volunteers' computers come and go: power cuts, a closed laptop, an owner who needs their PC back. Shanidar is designed around that.</p>
-        <ul>
+        <p>Lab computers get switched off, restarted and borrowed, and the power goes out. Shanidar expects that.</p>
+        <ul class="ticks">
           <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Every job is held on a short lease. If a computer stops answering, the job goes to another one.</span></li>
           <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Long experiments save checkpoints and carry on from the last one, not from the start.</span></li>
           <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>A slow computer gets a backup copy of its work. Whichever finishes first wins.</span></li>
         </ul>
       </div>
-      <div class="pcs reveal" aria-hidden="true">
-        <svg viewBox="0 0 600 270">
-          <g class="pc-dead">
-            <rect class="pc-body" x="20" y="40" width="160" height="120" rx="12"/>
-            <rect class="pc-screen" x="34" y="54" width="132" height="80" rx="6"/>
-            <path class="pc-x" d="M84 78l32 32M116 78l-32 32"/>
-            <rect class="pc-body" x="80" y="160" width="40" height="16"/>
-            <text class="pc-label" x="100" y="204" text-anchor="middle">lab-pc-1</text>
-            <circle class="off-dot" cx="64" cy="228" r="5"/><text class="pc-state" x="76" y="232" fill="#B4472F">switched off</text>
-          </g>
-          <g>
-            <rect class="pc-body" x="220" y="40" width="160" height="120" rx="12"/>
-            <rect class="pc-screen" x="234" y="54" width="132" height="80" rx="6"/>
-            <rect class="pc-body" x="280" y="160" width="40" height="16"/>
-            <text class="pc-label" x="300" y="204" text-anchor="middle">lab-pc-2</text>
-            <circle class="ok-dot" cx="268" cy="228" r="5"/><text class="pc-state" x="280" y="232" fill="currentColor" style="fill:var(--ok)">took over</text>
-          </g>
-          <g>
-            <rect class="pc-body" x="420" y="40" width="160" height="120" rx="12"/>
-            <rect class="pc-screen" x="434" y="54" width="132" height="80" rx="6"/>
-            <rect class="pc-body" x="480" y="160" width="40" height="16"/>
-            <text class="pc-label" x="500" y="204" text-anchor="middle">maya-laptop</text>
-            <circle class="ok-dot" cx="468" cy="228" r="5"/><text class="pc-state" x="480" y="232" style="fill:var(--ok)">online</text>
-          </g>
-          <path class="hop" d="M100 30C150 0 250 0 300 30"/>
-          <g class="job-move" style="--hop:200px">
-            <rect class="job" x="62" y="80" width="76" height="28" rx="8"/>
-            <text class="job-t" x="100" y="99" text-anchor="middle">JOB 42</text>
-          </g>
-        </svg>
-      </div>
+      <figure class="failover">
+        <ol>
+          <li class="pc off">
+            <svg class="screen" viewBox="0 0 48 40" aria-hidden="true"><rect x="2" y="2" width="44" height="28" rx="3"/><path d="M16 38h16M24 30v8"/><path class="mark" d="m18 10 12 12M30 10 18 22"/></svg>
+            <div><b><bdi dir="ltr">lab-pc-1</bdi></b><span class="state">Switched off</span><span class="what">job interrupted</span></div>
+            <span class="chip-job ghost" aria-hidden="true">Job 42</span>
+          </li>
+          <li class="pc took">
+            <svg class="screen" viewBox="0 0 48 40" aria-hidden="true"><rect x="2" y="2" width="44" height="28" rx="3"/><path d="M16 38h16M24 30v8"/><path class="mark" d="m17 16 5 5 9-10"/></svg>
+            <div><b><bdi dir="ltr">lab-pc-2</bdi></b><span class="state">Took over</span><span class="what">continues the job</span></div>
+            <span class="chip-job">Job 42</span>
+          </li>
+          <li class="pc">
+            <svg class="screen" viewBox="0 0 48 40" aria-hidden="true"><rect x="2" y="2" width="44" height="28" rx="3"/><path d="M16 38h16M24 30v8"/></svg>
+            <div><b><bdi dir="ltr">lab-pc-3</bdi></b><span class="state">Online</span><span class="what">ready for work</span></div>
+          </li>
+        </ol>
+        <figcaption>Example: job 42 moves from lab-pc-1, which was switched off, to lab-pc-2</figcaption>
+      </figure>
     </div>
   </section>
 
   <!-- DEMO -->
-  <section class="alt" id="demo" aria-labelledby="demo-h">
+  <section id="demo" aria-labelledby="demo-h">
     <div class="wrap">
-      <div class="head reveal">
+      <div class="head">
         <span class="eyebrow">See it working</span>
-        <h2 id="demo-h">A two-minute look at the prototype.</h2>
-        <p>Signing up, chatting with a model on your own PC, a lab sharing two computers, a computer failing mid-job and another taking over, the plugin directory, and an agent saving its work.</p>
+        <h2 id="demo-h">The prototype in four pictures.</h2>
+        <p>These are stills from a two-minute recording. On a slow or metered connection, they show the main steps without the video.</p>
       </div>
-      <div class="demo reveal">
-        <video controls preload="none" playsinline poster="/assets/demo-poster.jpg" width="1280" height="720" aria-describedby="demo-note">
+      <ol class="stills">
+        <li><figure><a href="/assets/demo/1-chat.webp"><img src="/assets/demo/1-chat.webp" width="960" height="480" loading="lazy" decoding="async" alt="Chat page: the question “why share idle computers for AI?” with a two-sentence answer below it."><span class="sr">Open larger picture</span></a><figcaption>A student asks a question, and a model on her own PC answers.</figcaption></figure></li>
+        <li><figure><a href="/assets/demo/2-computers.webp"><img src="/assets/demo/2-computers.webp" width="960" height="480" loading="lazy" decoding="async" alt="Computers page listing maya-laptop, lab-pc-1 and lab-pc-2, all online."><span class="sr">Open larger picture</span></a><figcaption>Two lab computers join the group with a one-time code.</figcaption></figure></li>
+        <li><figure><a href="/assets/demo/3-takeover.webp"><img src="/assets/demo/3-takeover.webp" width="960" height="480" loading="lazy" decoding="async" alt="Jobs page: the job “Count to 20” is running on computer 3, on its second try."><span class="sr">Open larger picture</span></a><figcaption>One is switched off in the middle of a job. The other takes over.</figcaption></figure></li>
+        <li><figure><a href="/assets/demo/4-agent.webp"><img src="/assets/demo/4-agent.webp" width="960" height="480" loading="lazy" decoding="async" alt="Agent page: a finished task with a three-point summary and the saved file summary.md."><span class="sr">Open larger picture</span></a><figcaption>An agent summarises her notes and saves the file, with every step logged.</figcaption></figure></li>
+      </ol>
+      <p class="callout" id="demo-note"><svg aria-hidden="true"><use href="#i-info"/></svg><span><b>What you're seeing:</b> recorded live on one laptop with demo accounts. The extra computers are simulated as separate workers on that same laptop.</span></p>
+      <h3 class="sub">Watch the full recording</h3>
+      <p class="note">2 min 9 s · 4.4 MB · narrated, with English captions. It loads only when you press play. <a href="/assets/shanidar-demo.mp4" download>Download the video (4.4 MB)</a></p>
+      <div class="demo">
+        <video controls preload="none" loading="lazy" playsinline poster="/assets/demo-poster.jpg" width="1280" height="720" aria-label="Watch the full recording" aria-describedby="demo-note">
           <source src="/assets/shanidar-demo.mp4" type="video/mp4">
-          Your browser can't play this video. <a href="/assets/shanidar-demo.mp4">Download the demo</a>.
+          <track kind="captions" src="/assets/demo/captions.en.vtt" srclang="en" label="English">
+          <p>This browser can't play the video. The pictures above show the main steps.</p>
         </video>
-      </div>
-      <p class="note" id="demo-note">With narration. Recorded live on one laptop with demo accounts; the extra computers are simulated as separate workers.</p>
-    </div>
-  </section>
-
-  <!-- FEATURES -->
-  <section aria-labelledby="feat-h">
-    <div class="wrap">
-      <div class="head reveal">
-        <span class="eyebrow">What's being built</span>
-        <h2 id="feat-h">More than a chatbot.</h2>
-        <p>Shanidar is built by its community and powered by its community. Contributors can share code, plugins and ideas as well as computers.</p>
-      </div>
-      <div class="features">
-        <article class="feature reveal">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H8l-4 4V5a2 2 0 0 1 2-2h13a2 2 0 0 1 2 2z"/></svg>
-          <h3>Free basic chat</h3>
-          <p>Open models for everyone, streaming answers in about a second on an ordinary laptop.</p>
-        </article>
-        <article class="feature reveal">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v5.5L4.6 18.2A1.9 1.9 0 0 0 6.3 21h11.4a1.9 1.9 0 0 0 1.7-2.8L14 8.5V3M7 15h10"/></svg>
-          <h3>Research labs</h3>
-          <p>Train and compare models across many computers. Experiments save checkpoints and continue elsewhere if a PC goes away.</p>
-        </article>
-        <article class="feature reveal">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 4v4M9 13h.01M15 13h.01"/></svg>
-          <h3>Agents</h3>
-          <p>Give a task, leave, and come back to every step it took. The page shows plainly which files it really saved.</p>
-        </article>
-        <article class="feature reveal">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 2v6M15 2v6M7 8h10v4a5 5 0 0 1-10 0zM12 17v5"/></svg>
-          <h3>Plugins</h3>
-          <p>Build tools once and share them, or keep them private for your research. Public plugins are reviewed, and so is every new version.</p>
-        </article>
-        <article class="feature reveal">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 17l6-6-6-6M12 19h8"/></svg>
-          <h3>Coding assistant</h3>
-          <p>A terminal coding agent that runs on your own PC by default and asks before every edit and command.</p>
-        </article>
-        <article class="feature reveal">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
-          <h3>Your files, kept safe</h3>
-          <p>Workspaces for datasets and results, stored on trusted storage with backups, never on volunteers' computers.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- PRIVACY -->
-  <section class="alt" aria-labelledby="priv-h">
-    <div class="wrap">
-      <div class="head reveal">
-        <span class="eyebrow">Privacy, said plainly</span>
-        <h2 id="priv-h">We tell you what a sandbox can and can't do.</h2>
-      </div>
-      <div class="promise">
-        <article class="card yes reveal">
-          <h3><svg aria-hidden="true"><use href="#i-shield"/></svg>What Shanidar guarantees</h3>
-          <ul>
-            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Work that uses your private files runs only on trusted computers or your own PC.</span></li>
-            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>On volunteers' PCs, AI questions run in an OS sandbox that can use the full graphics card, and agents' code runs only in a VM sandbox, on the processor only. Jobs there have no internet, and nothing is kept afterwards.</span></li>
-            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Volunteers' own use always comes first. They can set limits, pause or leave at any time.</span></li>
-            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Every model and engine download is checked against a published fingerprint.</span></li>
-          </ul>
-        </article>
-        <article class="card honest reveal">
-          <h3><svg aria-hidden="true"><use href="#i-info"/></svg>What we won't pretend</h3>
-          <ul>
-            <li><svg aria-hidden="true"><use href="#i-info"/></svg><span>A sandbox protects the volunteer's PC, but its owner could still inspect a job while it runs. That is why private work never goes there.</span></li>
-            <li><svg aria-hidden="true"><use href="#i-info"/></svg><span>An OS sandbox is strong but weaker than a VM; it's used for AI jobs only.</span></li>
-            <li><svg aria-hidden="true"><use href="#i-info"/></svg><span>Small open models are useful, but they make mistakes, especially with numbers. We show you what they actually did.</span></li>
-          </ul>
-        </article>
       </div>
     </div>
   </section>
 
   <!-- STATUS -->
-  <section id="status" aria-labelledby="status-h">
-    <div class="wrap status">
-      <div class="head reveal">
-        <span class="eyebrow">Where we are</span>
-        <h2 id="status-h">A working prototype, preparing for its first pilots.</h2>
-        <p>Shanidar runs end to end today on one laptop, with simulated extra computers. Next it goes to real people: university students and labs in Sulaymaniyah, then any community with spare computers.</p>
+  <section class="alt" id="status" aria-labelledby="status-h">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">What exists today</span>
+        <h2 id="status-h">A working prototype, and what comes next.</h2>
+        <p>Everything under “Working prototype” runs today and is covered by more than 460 automated tests. It has been developed on one laptop, and no lab has used it yet.</p>
       </div>
-      <ol class="timeline reveal">
-        <li class="done"><span class="pip" aria-hidden="true"><svg><use href="#i-check"/></svg></span><div><b>Gateway and model runner</b><span>One API for local, community and provider models</span></div></li>
-        <li class="done"><span class="pip" aria-hidden="true"><svg><use href="#i-check"/></svg></span><div><b>Community computers</b><span>Join codes, owner limits, failover, sandboxing</span></div></li>
-        <li class="done"><span class="pip" aria-hidden="true"><svg><use href="#i-check"/></svg></span><div><b>Plugins, agents, labs and files</b><span>Built and tested, with 360+ automated tests</span></div></li>
-        <li class="now"><span class="pip" aria-hidden="true"></span><div><b>First pilots</b><span>Students and labs in Sulaymaniyah, Kurdistan Region</span></div></li>
-        <li><span class="pip" aria-hidden="true"></span><div><b>Public release</b><span>Open code, installers and a guide for running your own community node</span></div></li>
-      </ol>
+      <div class="group-h"><h3>Working prototype</h3><span class="pill now">Runs today, on one laptop</span></div>
+      <ul class="works">
+        <li><h4>Chat</h4><p>Open models in the browser, with answers streamed as they are written. Speed depends on the model's size and the computer's memory and graphics card.</p><p class="lim"><b>Limit today:</b> models small enough for a lab PC make mistakes, especially with numbers.</p></li>
+        <li><h4>Research labs</h4><p>Run many small experiments side by side and compare the results. Each run is its own job on one PC, with checkpoints so another PC can continue it.</p><p class="lim"><b>Limit today:</b> small NumPy training examples. One model is never trained across several PCs at once.</p></li>
+        <li><h4>Agents</h4><p>Give a task, leave, and come back to every step it took and the files it really saved.</p><p class="lim"><b>Limit today:</b> no internet access, and small models can take wrong turns.</p></li>
+        <li><h4>Plugins</h4><p>Build a small tool once, then share it or keep it private. Each public version is reviewed before others can run it.</p><p class="lim"><b>Limit today:</b> a handful of example plugins so far.</p></li>
+        <li><h4>Coding assistant</h4><p>A terminal assistant that works inside one folder and asks before every edit and command.</p><p class="lim"><b>Limit today:</b> as good as the model you give it.</p></li>
+        <li><h4>Files</h4><p>Keep files and results on the group's own server. They are never sent to volunteers' computers.</p><p class="lim"><b>Limit today:</b> someone has to start each backup by hand.</p></li>
+      </ul>
+      <div class="group-h"><h3>Planned, not available yet</h3><span class="pill">Next phases</span></div>
+      <dl class="planned">
+        <div><dt>A first real lab</dt><dd>Several physical computers on one campus network, used by real students.</dd></div>
+        <div><dt>Bigger experiments</dt><dd>Ready-made PyTorch and GPU training environments for Labs.</dd></div>
+        <div><dt>Volunteers beyond the lab</dt><dd>Joining and sandboxing already work in tests. They still have to be proven on strangers' computers.</dd></div>
+        <div><dt>Safer storage</dt><dd>Automatic backups and dedicated storage for the group's files.</dd></div>
+        <div><dt>Kurdish and Arabic</dt><dd>An interface in Sorani and Arabic. We haven't tested how well the models answer in either language.</dd></div>
+      </dl>
     </div>
   </section>
 
-  <!-- CTA -->
-  <section class="alt cta" aria-labelledby="cta-h">
+  <!-- PRIVACY -->
+  <section id="limits" aria-labelledby="priv-h">
     <div class="wrap">
-      <svg class="mark reveal" aria-hidden="true" style="color:var(--fg)"><use href="#logo-arch"/></svg>
-      <h2 id="cta-h" class="reveal">Shanidar is coming soon.</h2>
-      <p class="reveal">Want to try it in your class or lab, share a computer, or help build it? We'd like to hear from you.</p>
-      <div class="actions reveal">
-        <a class="btn primary" href="/pilot.html"><svg aria-hidden="true"><use href="#i-mail"/></svg>Join the pilot</a>
-        <a class="btn ghost" href="mailto:peshawa65@gmail.com?subject=Tell%20me%20when%20Shanidar%20launches">Get notified at launch</a>
+      <div class="head">
+        <span class="eyebrow">Privacy, said plainly</span>
+        <h2 id="priv-h">We tell you what a sandbox can and can't do.</h2>
+      </div>
+      <div class="candour">
+        <h3>What we won't pretend</h3>
+        <ul>
+          <li><b>A sandbox doesn't hide your work from the PC's owner.</b> It protects the volunteer's computer, but the owner could still inspect a job while it runs. That is why private work never goes there.</li>
+          <li><b>Whoever runs the gateway holds the data.</b> Accounts, chats and files are stored on that computer, so its administrator could read them.</li>
+          <li><b>An OS sandbox is weaker than a virtual machine.</b> We use it for AI questions only, never for other people's code.</li>
+          <li><b>Training jobs can reach a volunteer's graphics driver.</b> They run in Docker and may use an NVIDIA card. That is not a proven security boundary, and volunteers can switch it off.</li>
+          <li><b>Small open models make mistakes.</b> They are especially weak with numbers, so check anything that matters.</li>
+        </ul>
+      </div>
+      <div class="does">
+        <h3>What the design does</h3>
+        <ul class="ticks">
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Work that uses your private files runs only on trusted computers or your own PC.</span></li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>On volunteers' PCs, AI questions and agents' code run in a sandbox with no internet, and nothing is kept there afterwards.</span></li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Volunteers come first on their own PC. They can set limits, pause or leave at any time.</span></li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Models and engines from Shanidar's own catalogue are checked against a pinned fingerprint.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PILOT -->
+  <section class="alt" id="pilot" aria-labelledby="pilot-h">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">Pilot</span>
+        <h2 id="pilot-h">Seeking our first university computer lab pilot in Sulaymaniyah.</h2>
+        <p>No pilot has started yet. We're looking for one lab that wants to try this with us and tell us what breaks.</p>
+      </div>
+      <div class="pair">
+        <div>
+          <h3>What a lab needs</h3>
+          <ul class="plain"><li>A few computers on the same network</li><li>One person who may install software on them</li><li>Some students or staff who want to try it</li></ul>
+        </div>
+        <div>
+          <h3>What a lab gets</h3>
+          <ul class="plain"><li>Help setting it up, in person or online</li><li>Free use of everything that works today</li><li>A say in how it should be run</li></ul>
+        </div>
+      </div>
+      <div class="actions">
+        <a class="btn primary" href="/pilot.html">Join the pilot</a>
+        <p>Not ready yet? <a href="mailto:peshawa65@gmail.com?subject=Tell%20me%20when%20Shanidar%20launches">Get notified at launch</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="about-h">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">About</span>
+        <h2 id="about-h">Who is building this, and why the name.</h2>
+      </div>
+      <div class="pair wide">
+        <div class="maker">
+          <span class="tag">Maintainer</span>
+          <h3>Peshawa Nzar Mohammed</h3>
+          <p>Independent IT and cybersecurity student builder in Sulaymaniyah, Kurdistan. Shanidar is an independent project. No university has endorsed it or signed up to it.</p>
+          <p><b>Built with AI assistance.</b> AI coding tools helped write the prototype's code, tests and documentation, and this website. Peshawa directs the work and is responsible for it. The code is public, so anyone can check it.</p>
+          <ul class="links">
+            <li><a href="https://github.com/peshawa65" rel="noopener">GitHub profile</a></li>
+            <li><a href="https://github.com/peshawa65/shanidar/blob/master/LICENSE" rel="noopener">Apache-2.0 license</a></li>
+            <li><a href="/about.html">More about the project</a></li>
+          </ul>
+        </div>
+        <div class="story">
+          <svg viewBox="0 0 256 256" aria-hidden="true"><use href="#logo-arch"/></svg>
+          <h3>Every stone holds up the others</h3>
+          <p>Shanidar Cave, in the mountains of Kurdistan, is one of the oldest known places where people sheltered and cared for one another.</p>
+          <p>Our logo is an arch. It stands because every stone holds up the others. A lab full of ordinary computers can work the same way.</p>
+        </div>
       </div>
     </div>
   </section>
@@ -361,8 +386,22 @@
 
 <footer>
   <div class="wrap">
-    <p><b style="color:var(--fg)">Shanidar</b> is named after Shanidar Cave in Kurdistan, one of humanity's oldest shared shelters. Like the arch in our logo, it stands because every stone holds up the others.</p>
-    <p><a href="https://github.com/peshawa65/shanidar">Open source on GitHub</a> under Apache-2.0 · © 2026 Shanidar<br><a href="/pilot.html">Join the pilot</a> · <a href="/contribute.html">Contribute</a> · <a href="/about.html">About</a> · <a href="mailto:peshawa65@gmail.com">peshawa65@gmail.com</a></p>
+    <div>
+      <p><b>Shanidar</b> is named after Shanidar Cave in Kurdistan, one of humanity's oldest shared shelters. Like the arch in our logo, it stands because every stone holds up the others.</p>
+      <p class="fine">English only for now. Kurdish (Sorani) and Arabic will follow once native speakers have reviewed them.</p>
+      <p class="fine">© 2026 Shanidar · <a href="https://github.com/peshawa65/shanidar/blob/master/LICENSE" rel="noopener">Apache-2.0</a></p>
+    </div>
+    <nav aria-label="More pages">
+      <ul>
+        <li><a href="/#status">What works today</a></li>
+        <li><a href="/#limits">Privacy and limits</a></li>
+        <li><a href="/pilot.html">Join the pilot</a></li>
+        <li><a href="/contribute.html">Contribute</a></li>
+        <li><a href="/about.html">About</a></li>
+        <li><a href="https://github.com/peshawa65/shanidar" rel="noopener">Source on GitHub</a></li>
+        <li><a href="mailto:peshawa65@gmail.com">peshawa65@gmail.com</a></li>
+      </ul>
+    </nav>
   </div>
 </footer>
 

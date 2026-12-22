@@ -1,0 +1,22 @@
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F4F0E6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#17191E" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{t.meta.og_title}}">
+<meta property="og:description" content="{{t.meta.description}}">
+<meta property="og:image" content="{{cfg.url}}/assets/og.jpg">
+<meta property="og:url" content="{{cfg.url}}/{{cfg.path}}">
+<link rel="canonical" href="{{cfg.url}}/{{cfg.path}}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/favicon.ico" sizes="32x32">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@87.5,700;87.5,800&family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<script>
+  // Apply a saved theme before first paint so there is no flash.
+  try { const t = localStorage.getItem('shanidar-theme'); if (t) document.documentElement.dataset.theme = t; } catch {}
+</script>
+<link rel="stylesheet" href="/assets/site.css">

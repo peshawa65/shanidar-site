@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your first open-source contribution with Shanidar</title>
+<meta name="description" content="A one-page workshop handout: what open source is, setting up Git and GitHub, and your first pull request to Shanidar.">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="/assets/favicon.ico" sizes="32x32">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@87.5,700;87.5,800&family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<script>
+  try { const t = localStorage.getItem('shanidar-theme'); if (t) document.documentElement.dataset.theme = t; } catch {}
+</script>
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+  /* the handout: one A4 sheet when printed, a readable page on screen */
+  body { font-size: 16px; }
+  .sheet { width: min(860px, 100% - 2 * var(--gutter)); margin: 32px auto 56px; background: var(--panel); border: 1px solid var(--line); border-radius: 18px; box-shadow: var(--shadow); padding: clamp(20px, 4vw, 44px); }
+  .ws-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; border-bottom: 2px solid var(--fg); padding-bottom: 14px; }
+  .ws-top .brand svg.mark { width: 30px; height: 30px; color: var(--fg); }
+  .ws-top h1 { font-size: clamp(26px, 3.2vw + 10px, 38px); font-weight: 800; margin-top: 10px; max-width: 22ch; }
+  .ws-top p { color: var(--fg-2); margin-top: 6px; }
+  .ws-meta { font: 500 12px/1.9 var(--f-mono); color: var(--muted); text-align: end; white-space: nowrap; }
+  .ws-meta span { display: block; min-width: 170px; border-bottom: 1px solid var(--line-2); }
+  .sheet section { padding-block: 0; }
+  .cols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 18px 28px; margin-top: 18px; }
+  @media (max-width: 720px) { .cols { grid-template-columns: minmax(0, 1fr); } .ws-meta { display: none; } }
+  .blk h2 { font-size: 19px; font-weight: 800; display: flex; align-items: center; gap: 8px; }
+  .blk h2 .num { display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 7px; background: var(--fg); color: var(--bg); font: 700 13px/1 var(--f-mono); flex: none; }
+  .blk p, .blk li { color: var(--fg-2); font-size: 14.5px; line-height: 1.5; }
+  .blk p { margin-top: 6px; }
+  .blk ul, .blk ol { margin: 6px 0 0; padding-inline-start: 20px; display: grid; gap: 3px; }
+  .blk code, .steps code { font: 500 12.5px/1.45 var(--f-mono); background: var(--bg-2); border: 1px solid var(--line); border-radius: 5px; padding: 0 5px; overflow-wrap: anywhere; color: var(--fg); }
+  .steps { grid-column: 1 / -1; }
+  .steps ol { list-style: none; padding: 0; counter-reset: s; display: block; columns: 2; column-gap: 28px; margin-top: 8px; }
+  @media (max-width: 720px) { .steps ol { columns: 1; } }
+  .steps li { break-inside: avoid; margin-bottom: 7px; counter-increment: s; display: grid; grid-template-columns: 22px minmax(0, 1fr); gap: 8px; font-size: 14.5px; color: var(--fg-2); line-height: 1.45; }
+  .steps li::before { content: counter(s); font: 700 12px/22px var(--f-mono); text-align: center; height: 22px; border-radius: 50%; border: 1.5px solid var(--key); color: var(--key-text); }
+  .steps li b { color: var(--fg); }
+  .steps pre { margin: 4px 0 0; font: 500 12.5px/1.5 var(--f-mono); background: var(--bg-2); border: 1px solid var(--line); border-radius: 7px; padding: 6px 9px; white-space: pre-wrap; overflow-wrap: anywhere; color: var(--fg); }
+  .tip { margin-top: 18px; border: 1.5px dashed var(--key); border-radius: 12px; padding: 12px 16px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 20px; font-size: 14.5px; color: var(--fg-2); }
+  .tip b { color: var(--fg); }
+  .tip code { font: 500 13px var(--f-mono); color: var(--fg); overflow-wrap: anywhere; }
+  .ws-foot { margin-top: 14px; font-size: 12.5px; color: var(--muted); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; }
+  .screen-only { display: flex; justify-content: center; gap: 12px; margin-top: 24px; }
+  @page { size: A4; margin: 11mm 12mm; }
+  @media print {
+    :root, :root[data-theme="dark"] { --bg: #fff; --bg-2: #F3F1EB; --panel: #fff; --line: #D8D3C6; --line-2: #BDB6A5; --fg: #111; --fg-2: #2B2D33; --muted: #555; --key-text: #7A500A; color-scheme: light; }
+    body { background: #fff; font-size: 9.5pt; }
+    .sheet { width: auto; margin: 0; padding: 0; border: 0; box-shadow: none; border-radius: 0; }
+    .screen-only, .skip { display: none !important; }
+    .ws-top h1 { font-size: 22pt; margin-top: 4px; max-width: none; }
+    .ws-top p { margin-top: 2px; }
+    .ws-top .brand svg.mark { width: 22px; height: 22px; }
+    .ws-meta { line-height: 1.75; font-size: 8pt; }
+    .ws-top { padding-bottom: 6px; }
+    .cols { grid-template-columns: 1fr 1fr; gap: 12px 18px; margin-top: 12px; }
+    .ws-meta { display: block; }
+    .blk h2 { font-size: 13pt; }
+    .blk h2 .num { width: 18px; height: 18px; font-size: 9pt; }
+    .blk p, .blk li, .steps li, .tip { font-size: 10pt; line-height: 1.42; }
+    .blk p { margin-top: 3px; }
+    .blk ul, .blk ol { margin-top: 3px; gap: 1px; }
+    .steps ol { columns: 2; column-gap: 18px; margin-top: 6px; }
+    .steps li { margin-bottom: 5px; }
+    .steps li::before { height: 17px; font-size: 8.5pt; line-height: 17px; }
+    .steps li { grid-template-columns: 17px minmax(0, 1fr); gap: 6px; }
+    .blk code, .steps code, .steps pre, .tip code { font-size: 8.8pt; }
+    .steps pre { padding: 2px 6px; margin-top: 2px; line-height: 1.35; }
+    .tip { margin-top: 14px; padding: 7px 11px; }
+    .ws-foot { margin-top: 8px; font-size: 8pt; }
+    a { color: inherit; text-decoration: none; }
+    .blk, .steps li, .tip { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#sheet">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="logo-arch" viewBox="0 0 256 256"><path d="M74 210V176A54 54 0 0 1 109.25 125.36L96.28 76.95A104 104 0 0 0 24 176V210ZM232 210V176A104 104 0 0 0 159.72 76.95L146.75 125.36A54 54 0 0 1 182 176V210Z" fill="currentColor"/><path d="M154.72 56.96A122 122 0 0 0 101.28 56.96L123.6 140.27A36 36 0 0 1 132.4 140.27Z" fill="#C98A1B"/></symbol>
+  </defs>
+</svg>
+
+<main class="sheet" id="sheet">
+  <header class="ws-top">
+    <div>
+      <a class="brand" href="/" aria-label="Shanidar home"><svg class="mark" aria-hidden="true"><use href="#logo-arch"/></svg><span class="eyebrow">Workshop handout</span></a>
+      <h1>Your first open-source contribution with Shanidar</h1>
+      <p>From zero to a pull request in one session. Work in pairs, ask lots of questions.</p>
+    </div>
+    <div class="ws-meta" aria-hidden="true"><span>Name</span><span>Date</span><span>Your issue #</span></div>
+  </header>
+
+  <div class="cols">
+    <section class="blk">
+      <h2><span class="num">1</span>What open source is</h2>
+      <p>Open-source software publishes its code so <b>anyone can read, use, change and share it</b>. People improve it together in public: they report problems, discuss ideas, and offer changes called <b>pull requests</b>.</p>
+      <p>Shanidar is an open-source AI platform under the <b>Apache-2.0</b> license. What you contribute is shared under the same license, with your name in the project's history.</p>
+    </section>
+
+    <section class="blk">
+      <h2><span class="num">2</span>Before you start</h2>
+      <ul>
+        <li>Make a free account at <b>github.com</b>.</li>
+        <li>Install <b>Git</b> (git-scm.com) and <b>uv</b> (docs.astral.sh/uv). uv installs the right Python for you.</li>
+        <li>Tell Git who you are (once per computer):<br><code>git config --global user.name "Your Name"</code><br><code>git config --global user.email "you@example.com"</code></li>
+        <li>The first time you push, Git asks you to sign in to GitHub. Follow its steps.</li>
+      </ul>
+    </section>
+
+    <section class="blk steps">
+      <h2><span class="num">3</span>Your first pull request</h2>
+      <ol>
+        <li><span><b>Pick an issue</b> labelled <em>good first issue</em> and comment “I’d like to work on this”.</span></li>
+        <li><span><b>Fork</b>: press <em>Fork</em> on github.com/peshawa65/shanidar to get your own copy.</span></li>
+        <li><span><b>Clone</b> your copy to your computer:<pre>git clone https://github.com/YOU/shanidar.git
+cd shanidar</pre></span></li>
+        <li><span><b>Set up</b> and <b>run the tests</b>. They should all pass. No GPU, Docker or AI models are needed:<pre>uv sync
+uv run pytest -q</pre></span></li>
+        <li><span><b>Make a branch</b> for your change, so your main copy stays clean:<pre>git switch -c fix-guide-typo</pre></span></li>
+        <li><span><b>Change</b> the code or docs. For code, add or update a test. Run <code>uv run pytest -q</code> again.</span></li>
+        <li><span><b>Commit</b> with a short message that says what you did:<pre>git add docs/join-as-volunteer.md
+git commit -m "Fix a typo in the volunteer guide"</pre></span></li>
+        <li><span><b>Push</b> and open the pull request: <code>git push -u origin fix-guide-typo</code>, then press <em>Compare &amp; pull request</em> on GitHub and fill in the template.</span></li>
+      </ol>
+    </section>
+
+    <section class="blk">
+      <h2><span class="num">4</span>How review works</h2>
+      <ul>
+        <li>A maintainer reads your change, runs the tests and leaves comments.</li>
+        <li>They may ask for changes. That's normal, not a rejection. Fix them on the <b>same branch</b> and push again: the pull request updates by itself.</li>
+        <li>When it's approved, it's <b>merged</b>, and you're a Shanidar contributor.</li>
+      </ul>
+    </section>
+
+    <section class="blk">
+      <h2><span class="num">5</span>Etiquette</h2>
+      <ul>
+        <li><b>Keep it small</b>: one topic per pull request.</li>
+        <li><b>Describe what and why</b>, and how you tested it.</li>
+        <li><b>Be kind</b> in comments, and read the Code of Conduct.</li>
+        <li><b>No secrets</b>: never commit passwords, API keys or personal data.</li>
+        <li>Security problem? Report it privately (SECURITY.md), not in an issue.</li>
+      </ul>
+    </section>
+  </div>
+
+  <div class="tip">
+    <span><b>Find a first issue:</b> <code>github.com/peshawa65/shanidar/issues</code> → label <em>good first issue</em></span>
+    <span><b>Full guide:</b> <code>CONTRIBUTING.md</code> in the repository</span>
+  </div>
+  <p class="ws-foot"><span>Shanidar · open source under Apache-2.0 · {{cfg.host}}</span><span>Stuck? Ask your partner, then the session lead.</span></p>
+
+  <div class="screen-only">
+    <button class="btn primary" type="button" onclick="print()">Print this handout</button>
+    <a class="btn ghost" href="/contribute.html">Back to Contribute</a>
+  </div>
+</main>
+</body>
+</html>

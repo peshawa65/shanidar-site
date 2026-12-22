@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="{{t.meta.lang}}" dir="{{t.meta.dir}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{t.meta.title}}</title>
+<meta name="description" content="{{t.meta.description}}">
+{{> head}}
+</head>
+<body>
+<a class="skip" href="#main">{{t.meta.skip}}</a>
+
+{{> icons}}
+
+{{> header}}
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-h">
+    <div class="wrap grid">
+      <div>
+        <span class="badge"><span class="dot" aria-hidden="true"></span>{{t.hero.badge}}</span>
+        <h1 id="hero-h">{{t.hero.title}}</h1>
+        <p class="lead">{{t.hero.lead}}</p>
+        <div class="actions">
+          <a class="btn primary" href="/pilot.html">{{t.nav.join}}</a>
+          <a class="btn ghost" href="{{cfg.repo}}" rel="noopener"><svg aria-hidden="true"><use href="#i-github"/></svg>{{t.hero.github}}</a>
+        </div>
+        <ul class="meta">
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>{{t.hero.meta1}}</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>{{t.hero.meta2}}</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>{{t.hero.meta3}}</li>
+        </ul>
+      </div>
+      <div class="art" aria-hidden="true">
+        <svg viewBox="0 0 256 256">
+          <path class="arch stone" d="M74 210V176A54 54 0 0 1 109.25 125.36L96.28 76.95A104 104 0 0 0 24 176V210Z"/>
+          <path class="arch stone" d="M232 210V176A104 104 0 0 0 159.72 76.95L146.75 125.36A54 54 0 0 1 182 176V210Z"/>
+          <path class="keystone" d="M154.72 56.96A122 122 0 0 0 101.28 56.96L123.6 140.27A36 36 0 0 1 132.4 140.27Z"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY -->
+  <section class="alt" id="why" aria-labelledby="why-h">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">{{t.why.eyebrow}}</span>
+        <h2 id="why-h">{{t.why.title}}</h2>
+        <p>{{t.why.lead}}</p>
+      </div>
+      <div class="stats">
+        <div class="stat">
+          <div class="n">{{t.why.s1_n}}</div>
+          <p>{{t.why.s1}}</p>
+          <cite>{{t.why.source}} <a href="https://www.newamerica.org/?p=57812">New America</a></cite>
+        </div>
+        <div class="stat">
+          <div class="n">{{t.why.s2_n}}</div>
+          <p>{{t.why.s2}}</p>
+          <cite>{{t.why.source}} <a href="https://aiforgood.itu.int/who-controls-frontier-ai-building-a-plan-for-diffused-access/">ITU AI for Good</a></cite>
+        </div>
+        <div class="stat">
+          <div class="n">{{t.why.s3_n}}</div>
+          <p>{{t.why.s3}}</p>
+          <cite>{{t.why.source}} <a href="https://freedomhouse.org/country/iraq/freedom-net/2024">Freedom House</a></cite>
+        </div>
+      </div>
+      <h3 class="sub">{{t.why.outage_title}}</h3>
+      <dl class="outage">
+        <div class="ok"><dt>{{t.why.keeps_h}}</dt><dd>{{t.why.keeps}}</dd></div>
+        <div><dt>{{t.why.stops_h}}</dt><dd>{{t.why.stops}}</dd></div>
+        <div class="open"><dt>{{t.why.unproven_h}}</dt><dd>{{t.why.unproven}}</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- HOW -->
+  <section id="how" aria-labelledby="how-h">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">{{t.how.eyebrow}}</span>
+        <h2 id="how-h">{{t.how.title}}</h2>
+        <p>{{t.how.lead}}</p>
+      </div>
+      <figure class="flow">
+        <div class="flow-map">
+          <div class="node"><b>{{t.how.d_you}}</b><span>{{t.how.d_you_s}}</span></div>
+          <div class="node gate"><b>{{t.how.d_gate}}</b><span>{{t.how.d_gate_s}}</span></div>
+          <ul class="ways">
+            <li class="node"><b>{{t.how.d_own}}</b><span>{{t.how.d_own_s}}</span></li>
+            <li class="node"><b>{{t.how.d_com}}</b><span>{{t.how.d_com_s}}</span></li>
+            <li class="node"><b>{{t.how.d_key}}</b><span>{{t.how.d_key_s}}</span></li>
+          </ul>
+        </div>
+        <figcaption>{{t.how.caption}}</figcaption>
+      </figure>
+
+      <!-- Simple / Developers. Without JavaScript the switch stays hidden and both parts show, one after the other. -->
+      <div class="detail" id="detail">
+        <div class="seg" role="tablist" aria-label="{{t.how.toggle}}" hidden>
+          <button type="button" role="tab" id="tab-simple" aria-selected="true">{{t.how.simple}}</button>
+          <button type="button" role="tab" id="tab-dev" aria-selected="false" tabindex="-1">{{t.how.dev}}</button>
+        </div>
+        <div id="simple" data-tab="tab-simple">
+          <div class="routes">
+            <div class="route">
+              <h3>{{t.how.d_own}}</h3>
+              <span class="tag">{{t.how.c1_tag}}</span>
+              <p>{{t.how.c1}}</p>
+            </div>
+            <div class="route">
+              <h3>{{t.how.d_com}}</h3>
+              <span class="tag">{{t.how.c2_tag}}</span>
+              <p>{{t.how.c2}}</p>
+            </div>
+            <div class="route">
+              <h3>{{t.how.d_key}}</h3>
+              <span class="tag">{{t.how.c3_tag}}</span>
+              <p>{{t.how.c3}}</p>
+            </div>
+          </div>
+        </div>
+        <div id="developers" data-tab="tab-dev">
+          <div class="dev">
+            <div>
+              <h3>{{t.how.dev_h}}</h3>
+              <p>{{t.how.dev_p}}</p>
+              <pre dir="ltr" tabindex="0" aria-label="{{t.how.dev_h}}"><code>POST /v1/chat/completions
+Authorization: Bearer &lt;your Shanidar key&gt;
+
+{
+  "model": "local/qwen2.5:7b",
+  "messages": [
+    {"role": "user", "content": "Hello"}
+  ]
+}</code></pre>
+              <dl class="prefixes">
+                <div><dt><code dir="ltr">local/</code></dt><dd>{{t.how.r1}}</dd></div>
+                <div><dt><code dir="ltr">community/</code></dt><dd>{{t.how.r2}}</dd></div>
+                <div><dt><code dir="ltr">openai/</code> <code dir="ltr">anthropic/</code></dt><dd>{{t.how.r3}}</dd></div>
+              </dl>
+            </div>
+            <div>
+              <h3>{{t.how.arch_h}}</h3>
+              <ul class="plain">
+                <li>{{t.how.a1}}</li>
+                <li>{{t.how.a2}}</li>
+                <li>{{t.how.a3}}</li>
+                <li>{{t.how.a4}}</li>
+                <li>{{t.how.a5}}</li>
+              </ul>
+              <a class="btn ghost" href="{{cfg.repo}}#readme" rel="noopener"><svg aria-hidden="true"><use href="#i-github"/></svg>{{t.how.dev_link}}</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESILIENCE -->
+  <section class="alt" aria-labelledby="res-h">
+    <div class="wrap resil">
+      <div class="head">
+        <span class="eyebrow">{{t.resil.eyebrow}}</span>
+        <h2 id="res-h">{{t.resil.title}}</h2>
+        <p>{{t.resil.lead}}</p>
+        <ul class="ticks">
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>{{t.resil.p1}}</span></li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>{{t.resil.p2}}</span></li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>{{t.resil.p3}}</span></li>
+        </ul>
+      </div>
+      <figure class="failover">
+        <ol>
+          <li class="pc off">
+            <svg class="screen" viewBox="0 0 48 40" aria-hidden="true"><rect x="2" y="2" width="44" height="28" rx="3"/><path d="M16 38h16M24 30v8"/><path class="mark" d="m18 10 12 12M30 10 18 22"/></svg>
+            <div><b><bdi dir="ltr">lab-pc-1</bdi></b><span class="state">{{t.resil.off}}</span><span class="what">{{t.resil.off_s}}</span></div>
+            <span class="chip-job ghost" aria-hidden="true">{{t.resil.job}}</span>
+          </li>
+          <li class="pc took">
+            <svg class="screen" viewBox="0 0 48 40" aria-hidden="true"><rect x="2" y="2" width="44" height="28" rx="3"/><path d="M16 38h16M24 30v8"/><path class="mark" d="m17 16 5 5 9-10"/></svg>
+            <div><b><bdi dir="ltr">lab-pc-2</bdi></b><span class="state">{{t.resil.took}}</span><span class="what">{{t.resil.took_s}}</span></div>
+            <span class="chip-job">{{t.resil.job}}</span>
+          </li>
+          <li class="pc">
+            <svg class="screen" viewBox="0 0 48 40" aria-hidden="true"><rect x="2" y="2" width="44" height="28" rx="3"/><path d="M16 38h16M24 30v8"/></svg>
+            <div><b><bdi dir="ltr">lab-pc-3</bdi></b><span class="state">{{t.resil.on}}</span><span class="what">{{t.resil.on_s}}</span></div>
+          </li>
+        </ol>
+        <figcaption>{{t.resil.fig}}</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- DEMO -->
+  <section id="demo" aria-labelledby="demo-h">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">{{t.demo.eyebrow}}</span>
+        <h2 id="demo-h">{{t.demo.title}}</h2>
+        <p>{{t.demo.lead}}</p>
+      </div>
+      <ol class="stills">
+        <li><figure><a href="/assets/demo/1-chat.webp"><img src="/assets/demo/1-chat.webp" width="960" height="480" loading="lazy" decoding="async" alt="{{t.demo.s1_alt}}"><span class="sr">{{t.demo.zoom}}</span></a><figcaption>{{t.demo.s1}}</figcaption></figure></li>
+        <li><figure><a href="/assets/demo/2-computers.webp"><img src="/assets/demo/2-computers.webp" width="960" height="480" loading="lazy" decoding="async" alt="{{t.demo.s2_alt}}"><span class="sr">{{t.demo.zoom}}</span></a><figcaption>{{t.demo.s2}}</figcaption></figure></li>
+        <li><figure><a href="/assets/demo/3-takeover.webp"><img src="/assets/demo/3-takeover.webp" width="960" height="480" loading="lazy" decoding="async" alt="{{t.demo.s3_alt}}"><span class="sr">{{t.demo.zoom}}</span></a><figcaption>{{t.demo.s3}}</figcaption></figure></li>
+        <li><figure><a href="/assets/demo/4-agent.webp"><img src="/assets/demo/4-agent.webp" width="960" height="480" loading="lazy" decoding="async" alt="{{t.demo.s4_alt}}"><span class="sr">{{t.demo.zoom}}</span></a><figcaption>{{t.demo.s4}}</figcaption></figure></li>
+      </ol>
+      <p class="callout" id="demo-note"><svg aria-hidden="true"><use href="#i-info"/></svg><span>{{t.demo.note}}</span></p>
+      <h3 class="sub">{{t.demo.video_h}}</h3>
+      <p class="note">{{t.demo.video_meta}} <a href="/assets/shanidar-demo.mp4" download>{{t.demo.download}}</a></p>
+      <div class="demo">
+        <video controls preload="none" loading="lazy" playsinline poster="/assets/demo-poster.jpg" width="1280" height="720" aria-label="{{t.demo.video_h}}" aria-describedby="demo-note">
+          <source src="/assets/shanidar-demo.mp4" type="video/mp4">
+          <track kind="captions" src="/assets/demo/captions.en.vtt" srclang="en" label="{{t.demo.captions}}">
+          <p>{{t.demo.nosupport}}</p>
+        </video>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATUS -->
+  <section class="alt" id="status" aria-labelledby="status-h">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">{{t.status.eyebrow}}</span>
+        <h2 id="status-h">{{t.status.title}}</h2>
+        <p>{{t.status.lead}}</p>
+      </div>
+      <div class="group-h"><h3>{{t.status.work_h}}</h3><span class="pill now">{{t.status.work_b}}</span></div>
+      <ul class="works">
+        <li><h4>{{t.status.f1}}</h4><p>{{t.status.f1_p}}</p><p class="lim"><b>{{t.status.limit}}</b> {{t.status.f1_l}}</p></li>
+        <li><h4>{{t.status.f2}}</h4><p>{{t.status.f2_p}}</p><p class="lim"><b>{{t.status.limit}}</b> {{t.status.f2_l}}</p></li>
+        <li><h4>{{t.status.f3}}</h4><p>{{t.status.f3_p}}</p><p class="lim"><b>{{t.status.limit}}</b> {{t.status.f3_l}}</p></li>
+        <li><h4>{{t.status.f4}}</h4><p>{{t.status.f4_p}}</p><p class="lim"><b>{{t.status.limit}}</b> {{t.status.f4_l}}</p></li>
+        <li><h4>{{t.status.f5}}</h4><p>{{t.status.f5_p}}</p><p class="lim"><b>{{t.status.limit}}</b> {{t.status.f5_l}}</p></li>
+        <li><h4>{{t.status.f6}}</h4><p>{{t.status.f6_p}}</p><p class="lim"><b>{{t.status.limit}}</b> {{t.status.f6_l}}</p></li>
+      </ul>
+      <div class="group-h"><h3>{{t.status.plan_h}}</h3><span class="pill">{{t.status.plan_b}}</span></div>
+      <dl class="planned">
+        <div><dt>{{t.status.n1}}</dt><dd>{{t.status.n1_p}}</dd></div>
+        <div><dt>{{t.status.n2}}</dt><dd>{{t.status.n2_p}}</dd></div>
+        <div><dt>{{t.status.n3}}</dt><dd>{{t.status.n3_p}}</dd></div>
+        <div><dt>{{t.status.n4}}</dt><dd>{{t.status.n4_p}}</dd></div>
+        <div><dt>{{t.status.n5}}</dt><dd>{{t.status.n5_p}}</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- PRIVACY -->
+  <section id="limits" aria-labelledby="priv-h">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">{{t.privacy.eyebrow}}</span>
+        <h2 id="priv-h">{{t.privacy.title}}</h2>
+      </div>
+      <div class="candour">
+        <h3>{{t.privacy.no_h}}</h3>
+        <ul>
+          <li>{{t.privacy.no1}}</li>
+          <li>{{t.privacy.no2}}</li>
+          <li>{{t.privacy.no3}}</li>
+          <li>{{t.privacy.no4}}</li>
+          <li>{{t.privacy.no5}}</li>
+        </ul>
+      </div>
+      <div class="does">
+        <h3>{{t.privacy.yes_h}}</h3>
+        <ul class="ticks">
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>{{t.privacy.yes1}}</span></li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>{{t.privacy.yes2}}</span></li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>{{t.privacy.yes3}}</span></li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>{{t.privacy.yes4}}</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PILOT -->
+  <section class="alt" id="pilot" aria-labelledby="pilot-h">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">{{t.pilot.eyebrow}}</span>
+        <h2 id="pilot-h">{{t.pilot.title}}</h2>
+        <p>{{t.pilot.lead}}</p>
+      </div>
+      <div class="pair">
+        <div>
+          <h3>{{t.pilot.need_h}}</h3>
+          <ul class="plain"><li>{{t.pilot.need1}}</li><li>{{t.pilot.need2}}</li><li>{{t.pilot.need3}}</li></ul>
+        </div>
+        <div>
+          <h3>{{t.pilot.get_h}}</h3>
+          <ul class="plain"><li>{{t.pilot.get1}}</li><li>{{t.pilot.get2}}</li><li>{{t.pilot.get3}}</li></ul>
+        </div>
+      </div>
+      <div class="actions">
+        <a class="btn primary" href="/pilot.html">{{t.pilot.cta}}</a>
+        <p>{{t.pilot.notify}} <a href="mailto:{{cfg.email}}?subject=Tell%20me%20when%20Shanidar%20launches">{{t.pilot.notify_link}}</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="about-h">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">{{t.about.eyebrow}}</span>
+        <h2 id="about-h">{{t.about.title}}</h2>
+      </div>
+      <div class="pair wide">
+        <div class="maker">
+          <span class="tag">{{t.about.role}}</span>
+          <h3>{{t.about.name}}</h3>
+          <p>{{t.about.bio}} {{t.about.indep}}</p>
+          <p>{{t.about.ai}}</p>
+          <ul class="links">
+            <li><a href="{{cfg.github_profile}}" rel="noopener">{{t.about.github}}</a></li>
+            <li><a href="{{cfg.repo}}/blob/master/LICENSE" rel="noopener">{{t.about.license}}</a></li>
+            <li><a href="/about.html">{{t.about.more}}</a></li>
+          </ul>
+        </div>
+        <div class="story">
+          <svg viewBox="0 0 256 256" aria-hidden="true"><use href="#logo-arch"/></svg>
+          <h3>{{t.about.story_h}}</h3>
+          <p>{{t.about.story1}}</p>
+          <p>{{t.about.story2}}</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+{{> footer}}
+
+<script src="/assets/site.js" defer></script>
+</body>
+</html>
