@@ -95,14 +95,14 @@
       <div class="next">
         <span class="tag">Coming later</span>
         <h2>People around the world will lend their computers</h2>
-        <p>Volunteers anywhere will share computing power to run your work, such as your chats. At first, this will be only for students and researchers. Nobody outside has joined yet.</p>
+        <p>Volunteers anywhere will share computing power to run your work, such as your chats. At first, this will be only for students and researchers, and the person who runs the group approves each computer. Nobody outside has joined yet.</p>
         <p class="lim">A volunteer could see your chat while it runs on their PC, so keep private things out of those chats. Work that uses your files will never go to them.</p>
       </div>
       <div class="now">
-        <span class="tag">Works today · more sources next</span>
+        <span class="tag">Works today</span>
         <h2>Bring the open model you want</h2>
-        <p>Start with the seven models in Shanidar's own catalogue. If a PC you own, or a trusted PC in your group, has Ollama, you can also use models from Ollama's library that fit on it.</p>
-        <p class="lim">Coming next: models from Hugging Face and other sources.</p>
+        <p>Start with the seven models in Shanidar's own catalogue, or add an open model from Hugging Face, a web link or a file on your PC. If a PC you own, or a trusted PC in your group, has Ollama, you can use the models you've downloaded with it too.</p>
+        <p class="lim">A model you add must be a GGUF file and fit on your PC. Because a model file can be harmful, models added this way run only in your system's sandbox.</p>
       </div>
     </div>
   </section>
@@ -178,7 +178,7 @@
             <div class="route">
               <h3>Community PCs</h3>
               <span class="tag">lab first · volunteers later</span>
-              <p>Your question goes to an available computer in the group. In a lab, those are the lab's own PCs. Later, volunteers around the world will lend theirs, at first only to students and researchers. Work that uses your files will never be sent to them.</p>
+              <p>Your question goes to an available computer in the group. In a lab, those are the lab's own PCs. Later, volunteers around the world will lend theirs, at first only to students and researchers, and only after the person who runs the group approves the computer. Work that uses your files will never be sent to them.</p>
             </div>
             <div class="route">
               <h3>Your own keys</h3>
@@ -213,7 +213,7 @@ Authorization: Bearer &lt;your Shanidar key&gt;
                 <li><b>Gateway and coordinator:</b> one Python app (FastAPI and SQLite). It listens on <code>127.0.0.1:8000</code> until you publish it on your network, and it stores accounts, chats and files.</li>
                 <li><b>Workers:</b> a small agent on each PC pulls jobs over HTTP, so a worker needs no open port.</li>
                 <li><b>Failover:</b> each job is on a 15-second lease, renewed while it runs. If the renewals stop, the job goes back in the queue.</li>
-                <li><b>Engine:</b> a pinned build of llama.cpp's <code>llama-server</code>, checked by SHA-256. Ollama also works on your own and trusted PCs.</li>
+                <li><b>Engine:</b> a pinned build of llama.cpp's <code>llama-server</code>, checked by SHA-256. GGUF models from outside the catalogue run only in the OS sandbox. Ollama also works on your own and trusted PCs.</li>
                 <li><b>No gateway at all:</b> <code>shanidar serve</code> gives you the same chat API on one PC, and nothing leaves it.</li>
               </ul>
               <a class="btn ghost" href="https://github.com/peshawa65/shanidar#readme" rel="noopener"><svg aria-hidden="true"><use href="#i-github"/></svg>Read the README</a>
@@ -292,7 +292,7 @@ Authorization: Bearer &lt;your Shanidar key&gt;
       <div class="head">
         <span class="eyebrow">What exists today</span>
         <h2 id="status-h">A working prototype, and what comes next.</h2>
-        <p>Everything under “Working prototype” runs today and is covered by more than 460 automated tests. It has been developed on one laptop, and no lab has used it yet.</p>
+        <p>Everything under “Working prototype” runs today, with more than 700 automated tests behind it. It has been developed on one laptop, and no lab or outside tester has used it yet.</p>
       </div>
       <div class="group-h"><h3>Working prototype</h3><span class="pill now">Runs today, on one laptop</span></div>
       <ul class="works">
@@ -302,12 +302,15 @@ Authorization: Bearer &lt;your Shanidar key&gt;
         <li><h4>Plugins</h4><p>Build a small tool once, then share it or keep it private. Each public version is reviewed before others can run it.</p><p class="lim"><b>Limit today:</b> a handful of example plugins so far.</p></li>
         <li><h4>Coding assistant</h4><p>A terminal assistant that works inside one folder and asks before every edit and command.</p><p class="lim"><b>Limit today:</b> as good as the model you give it.</p></li>
         <li><h4>Files</h4><p>Keep files and results on the group's own server. They are never sent to volunteers' computers.</p><p class="lim"><b>Limit today:</b> someone has to start each backup by hand.</p></li>
+        <li><h4>Open models</h4><p>Add a model from Hugging Face, a web link or a file. Before it downloads, you see its size, its licence and whether it fits your PC.</p><p class="lim"><b>Limit today:</b> GGUF files only. Shanidar can't tell whether a model's publisher can be trusted.</p></li>
+        <li><h4>Command line</h4><p>One command installs it on Windows, Linux or macOS, without administrator rights. Then download a model and chat in the terminal.</p><p class="lim"><b>Limit today:</b> on macOS it has run only on GitHub's test computers. We haven't tried a separate AMD card or Intel graphics.</p></li>
       </ul>
       <div class="group-h"><h3>Planned, not available yet</h3><span class="pill">Next phases</span></div>
       <dl class="planned">
         <div><dt>A first real lab</dt><dd>Several physical computers on one campus network, used by real students.</dd></div>
+        <div><dt>Desktop app</dt><dd>An app for Windows, Linux and macOS, so nobody needs a terminal. It's in testing and passes our automated checks on all three. It isn't signed yet, so there is no download.</dd></div>
         <div><dt>Bigger experiments</dt><dd>Ready-made PyTorch and GPU training environments for Labs.</dd></div>
-        <div><dt>Volunteers beyond the lab</dt><dd>People around the world will lend computing power to run your work, such as chats. At first, only for students and researchers. Joining and sandboxing work in our tests, but nobody outside has joined yet.</dd></div>
+        <div><dt>Volunteers beyond the lab</dt><dd>People around the world will lend computing power to run your work, such as chats. At first, only for students and researchers, and only on computers that the person who runs the group has approved. Joining and sandboxing work in our tests, but nobody outside has joined yet.</dd></div>
         <div><dt>Safer storage</dt><dd>Automatic backups and dedicated storage for the group's files.</dd></div>
         <div><dt>Kurdish and Arabic</dt><dd>An interface in Sorani and Arabic. We haven't tested how well the models answer in either language.</dd></div>
       </dl>

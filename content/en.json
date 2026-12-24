@@ -29,12 +29,12 @@
     "meta3": "Built in Sulaymaniyah, Kurdistan",
     "world_tag": "Coming later",
     "world_h": "People around the world will lend their computers",
-    "world": "Volunteers anywhere will share computing power to run your work, such as your chats. At first, this will be only for students and researchers. Nobody outside has joined yet.",
+    "world": "Volunteers anywhere will share computing power to run your work, such as your chats. At first, this will be only for students and researchers, and the person who runs the group approves each computer. Nobody outside has joined yet.",
     "world_limit": "A volunteer could see your chat while it runs on their PC, so keep private things out of those chats. Work that uses your files will never go to them.",
-    "models_tag": "Works today · more sources next",
+    "models_tag": "Works today",
     "models_h": "Bring the open model you want",
-    "models": "Start with the seven models in Shanidar's own catalogue. If a PC you own, or a trusted PC in your group, has Ollama, you can also use models from Ollama's library that fit on it.",
-    "models_next": "Coming next: models from Hugging Face and other sources."
+    "models": "Start with the seven models in Shanidar's own catalogue, or add an open model from Hugging Face, a web link or a file on your PC. If a PC you own, or a trusted PC in your group, has Ollama, you can use the models you've downloaded with it too.",
+    "models_next": "A model you add must be a GGUF file and fit on your PC. Because a model file can be harmful, models added this way run only in your system's sandbox."
   },
   "why": {
     "eyebrow": "Why it matters",
@@ -76,7 +76,7 @@
     "c1_tag": "free · most private",
     "c1": "The AI model runs on the computer in front of you. No other member's PC sees your question. If someone else runs the gateway, your chats are saved on their server.",
     "c2_tag": "lab first · volunteers later",
-    "c2": "Your question goes to an available computer in the group. In a lab, those are the lab's own PCs. Later, volunteers around the world will lend theirs, at first only to students and researchers. Work that uses your files will never be sent to them.",
+    "c2": "Your question goes to an available computer in the group. In a lab, those are the lab's own PCs. Later, volunteers around the world will lend theirs, at first only to students and researchers, and only after the person who runs the group approves the computer. Work that uses your files will never be sent to them.",
     "c3_tag": "any provider · billed to you",
     "c3": "Already pay for OpenAI, Anthropic, Google or another service? Add your key and use it here too. Your question then goes to that company.",
     "dev_h": "One API, three prefixes",
@@ -88,7 +88,7 @@
     "a1": "<b>Gateway and coordinator:</b> one Python app (FastAPI and SQLite). It listens on <code>127.0.0.1:8000</code> until you publish it on your network, and it stores accounts, chats and files.",
     "a2": "<b>Workers:</b> a small agent on each PC pulls jobs over HTTP, so a worker needs no open port.",
     "a3": "<b>Failover:</b> each job is on a 15-second lease, renewed while it runs. If the renewals stop, the job goes back in the queue.",
-    "a4": "<b>Engine:</b> a pinned build of llama.cpp's <code>llama-server</code>, checked by SHA-256. Ollama also works on your own and trusted PCs.",
+    "a4": "<b>Engine:</b> a pinned build of llama.cpp's <code>llama-server</code>, checked by SHA-256. GGUF models from outside the catalogue run only in the OS sandbox. Ollama also works on your own and trusted PCs.",
     "a5": "<b>No gateway at all:</b> <code>shanidar serve</code> gives you the same chat API on one PC, and nothing leaves it.",
     "dev_link": "Read the README"
   },
@@ -131,7 +131,7 @@
   "status": {
     "eyebrow": "What exists today",
     "title": "A working prototype, and what comes next.",
-    "lead": "Everything under “Working prototype” runs today and is covered by more than 460 automated tests. It has been developed on one laptop, and no lab has used it yet.",
+    "lead": "Everything under “Working prototype” runs today, with more than 700 automated tests behind it. It has been developed on one laptop, and no lab or outside tester has used it yet.",
     "work_h": "Working prototype",
     "work_b": "Runs today, on one laptop",
     "limit": "Limit today:",
@@ -153,6 +153,12 @@
     "f6": "Files",
     "f6_p": "Keep files and results on the group's own server. They are never sent to volunteers' computers.",
     "f6_l": "someone has to start each backup by hand.",
+    "f7": "Open models",
+    "f7_p": "Add a model from Hugging Face, a web link or a file. Before it downloads, you see its size, its licence and whether it fits your PC.",
+    "f7_l": "GGUF files only. Shanidar can't tell whether a model's publisher can be trusted.",
+    "f8": "Command line",
+    "f8_p": "One command installs it on Windows, Linux or macOS, without administrator rights. Then download a model and chat in the terminal.",
+    "f8_l": "on macOS it has run only on GitHub's test computers. We haven't tried a separate AMD card or Intel graphics.",
     "plan_h": "Planned, not available yet",
     "plan_b": "Next phases",
     "n1": "A first real lab",
@@ -160,11 +166,13 @@
     "n2": "Bigger experiments",
     "n2_p": "Ready-made PyTorch and GPU training environments for Labs.",
     "n3": "Volunteers beyond the lab",
-    "n3_p": "People around the world will lend computing power to run your work, such as chats. At first, only for students and researchers. Joining and sandboxing work in our tests, but nobody outside has joined yet.",
+    "n3_p": "People around the world will lend computing power to run your work, such as chats. At first, only for students and researchers, and only on computers that the person who runs the group has approved. Joining and sandboxing work in our tests, but nobody outside has joined yet.",
     "n4": "Safer storage",
     "n4_p": "Automatic backups and dedicated storage for the group's files.",
     "n5": "Kurdish and Arabic",
-    "n5_p": "An interface in Sorani and Arabic. We haven't tested how well the models answer in either language."
+    "n5_p": "An interface in Sorani and Arabic. We haven't tested how well the models answer in either language.",
+    "n6": "Desktop app",
+    "n6_p": "An app for Windows, Linux and macOS, so nobody needs a terminal. It's in testing and passes our automated checks on all three. It isn't signed yet, so there is no download."
   },
   "privacy": {
     "eyebrow": "Privacy, said plainly",
