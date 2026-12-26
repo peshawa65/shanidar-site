@@ -26,15 +26,15 @@ python -m http.server 8080       # preview at http://127.0.0.1:8080
 
 A new address also has to be set as a custom domain in Render.
 
-## Kurdish (Sorani) and Arabic
+## Other languages
 
 The site is **English only**. Please don't add machine-translated text. When a native speaker has written or reviewed
 a translation of the home page:
 
-1. Copy `content/en.json` to `content/ckb.json` (Sorani) or `content/ar.json` (Arabic) and translate the values.
+1. Copy `content/en.json` to `content/<language code>.json` and translate the values.
    Keep the keys, the HTML tags and names such as `lab-pc-1`.
-2. In its `meta` block set `"lang": "ckb"` or `"ar"` and `"dir": "rtl"`, and keep `"reviewed": false` while working.
-3. After the review, set `"reviewed": true` and build. The page appears at `/ckb/` or `/ar/`.
+2. In its `meta` block set `"lang"` to the same code, and `"dir": "rtl"` if the language is written from right to left. Keep `"reviewed": false` while working.
+3. After the review, set `"reviewed": true` and build. The page appears at `/<language code>/`.
 4. Add links between the languages, `hreflang` tags, and translated captions for the video.
 
 The styles use logical properties (`margin-inline`, `inset-inline`, `text-align: start`), so the layout flips by itself.
