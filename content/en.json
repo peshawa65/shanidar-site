@@ -41,7 +41,7 @@
     "title": "Communities shouldn't have to rent their intelligence from a distant cloud.",
     "lead": "Using AI well today usually means a data centre far away and a subscription in dollars. Many students have neither. Their university does have rooms full of computers.",
     "s1_n": "~90<small>%</small>",
-    "s1": "of the world's GPU cluster performance sits in just two countries, the United States and China.",
+    "s1": "of the world's GPU cluster performance sits in just two countries.",
     "s2_n": "0 <small>of 100</small>",
     "s2": "of the computing clusters able to train large AI models are hosted in developing countries.",
     "source": "Source:"
