@@ -39,21 +39,12 @@
   "why": {
     "eyebrow": "Why it matters",
     "title": "Communities shouldn't have to rent their intelligence from a distant cloud.",
-    "lead": "Using AI well today usually means a data centre far away, a subscription in dollars and a reliable connection. Many students have none of those. Their university does have rooms full of computers.",
+    "lead": "Using AI well today usually means a data centre far away and a subscription in dollars. Many students have neither. Their university does have rooms full of computers.",
     "s1_n": "~90<small>%</small>",
     "s1": "of the world's GPU cluster performance sits in just two countries, the United States and China.",
     "s2_n": "0 <small>of 100</small>",
     "s2": "of the computing clusters able to train large AI models are hosted in developing countries.",
-    "s3_n": "66",
-    "s3": "internet shutdowns in Iraq in 2023, most during school exams. Online-only AI fails exactly when students need it.",
-    "source": "Source:",
-    "outage_title": "When the internet goes down",
-    "keeps_h": "Keeps working",
-    "keeps": "Models that are already downloaded, on lab computers that still have power and are on the same network.",
-    "stops_h": "Stops",
-    "stops": "Outside AI providers, new model downloads, and anyone who connects from outside the building.",
-    "unproven_h": "Not proven yet",
-    "unproven": "Shanidar has run on one laptop. It has not been through a real shutdown in a real lab. The first pilot is how we find out."
+    "source": "Source:"
   },
   "how": {
     "eyebrow": "How it works",

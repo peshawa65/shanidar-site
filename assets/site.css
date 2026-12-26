@@ -138,7 +138,7 @@ section { padding-block: clamp(64px, 9vw, 120px); }
 .head p { margin-block-start: 18px; color: var(--fg-2); font-size: clamp(17px, .6vw + 14px, 19px); }
 
 /* problem stats */
-.stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-block-start: 48px; }
+.stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-block-start: 48px; }
 @media (max-width: 880px) { .stats { grid-template-columns: minmax(0, 1fr); } }
 .stat { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); padding: 28px; display: flex; flex-direction: column; gap: 14px; }
 .stat .n { font: 800 clamp(44px, 4vw + 16px, 64px)/1 var(--f-display); font-stretch: 87.5%; letter-spacing: -.02em; }
@@ -234,14 +234,6 @@ footer nav a { display: inline-block; padding-block: 8px; color: var(--fg-2); ov
 .callout b, .plain b, .candour b, .lim b, .maker p b { color: var(--fg); font-weight: 600; }
 .note a { color: var(--fg); }
 
-/* what happens in an outage */
-.outage { margin: 24px 0 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 32px; }
-.outage > div { border-block-start: 3px solid var(--line-2); padding-block-start: 16px; }
-.outage > .ok { border-block-start-color: var(--ok); }
-.outage > .open { border-block-start-color: var(--key); }
-.outage dt { font-weight: 600; }
-.outage dd { margin: 6px 0 0; color: var(--fg-2); }
-@media (max-width: 880px) { .outage { grid-template-columns: minmax(0, 1fr); gap: 24px; } }
 
 /* one gateway, three routes */
 .flow { margin: 48px 0 0; }
