@@ -42,6 +42,11 @@ online = set()
 for path, html in build.build().items():
     if not path.exists() or path.read_text(encoding="utf-8") != html:
         bad.append(f"{path.name}: out of date, run python tools/build.py")
+for f in [*ROOT.glob("*.html"), *(ROOT / "assets").rglob("*.css")]:          # links are fine; nothing may load from elsewhere by itself
+    text = f.read_text(encoding="utf-8")
+    text = re.sub(r'<link rel="canonical"[^>]*>', "", text)
+    for m in re.findall(r'''<(?:link|script|img|source|video|track|iframe)\b[^>]*?\s(?:href|src|srcset|poster)=["']?((?:https?:)?//[^"'\s>]+)|url\(["']?((?:https?:)?//[^"')]+)|@import\s+["']?((?:https?:)?//[^"']+)''', text):
+        bad.append(f"{f.name}: loads something from another address: {''.join(m)}")
 for name, p in pages.items():
     bad += [f"{name}: {i}" for i in p.issues]
     bad += [f"{name}: id used twice: {i}" for i in {i for i in p.ids if p.ids.count(i) > 1}]
