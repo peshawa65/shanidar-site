@@ -176,7 +176,7 @@
     "no5": "<b>Small open models make mistakes.</b> They are especially weak with numbers, so check anything that matters.",
     "yes_h": "What the design does",
     "yes1": "Work that uses your private files runs only on trusted computers or your own PC.",
-    "yes2": "On volunteers' PCs, AI questions and agents' code run in a sandbox with no internet, and nothing is kept there afterwards.",
+    "yes2": "On volunteers' PCs, AI questions and agents' code run in a sandbox with no internet, and we don't save your conversations on their disks.",
     "yes3": "Volunteers come first on their own PC. They can set limits, pause or leave at any time.",
     "yes4": "Models and engines from Shanidar's own catalogue are checked against a pinned fingerprint."
   },
